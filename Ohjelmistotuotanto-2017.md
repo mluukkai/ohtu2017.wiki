@@ -2,24 +2,24 @@ Kurssilla käsitellään ohjelmistotuotantoprojektien hallinnan, työvaiheiden j
 
 Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtävät ja ns. miniprojektin
 
-**kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true)
+**kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
 
-* [koe](https://github.com/mluukkai/ohtu2016/tree/master/misc/koe100516.pdf) korjattu, kurssin alustavat [tulokset](https://github.com/mluukkai/ohtu2016/tree/master/misc/tulos.pdf) 
-  * [arvosteluperusteet ja mallivastaukset](https://github.com/mluukkai/ohtu2016/wiki/mallivastaus-ja-arvosteluperusteet)
-* [Miniprojektin](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti) lopputoimenpiteet
-  * [loppuraportti](https://github.com/mluukkai/ohtu2016/wiki/Miniprojektin-arvosteluperusteita#edellisten-lis%C3%A4ksi-ryhm%C3%A4-laatii-projektin-kulusta-pienen-raportin-noin-2-sivua), deadline 9.5. klo 23.59
-  * [vertaisarvio](http://ohtustats2016.herokuapp.com/peer_reviews/new)
-* viimeisellä luennolla vierailleen Simo Råmanin [kalvot](https://github.com/mluukkai/ohtu2016/tree/master/misc/reaktor.pdf)
-* kurssin irc-kanava [#ohtu2016](http://chat.mibbit.com/?server=ircnet.eversible.com&channel=%23ohtu2016)
+* [koe](https://github.com/mluukkai/ohtu2017/tree/master/misc/koe100516.pdf) korjattu, kurssin alustavat [tulokset](https://github.com/mluukkai/ohtu2017/tree/master/misc/tulos.pdf) 
+  * [arvosteluperusteet ja mallivastaukset](https://github.com/mluukkai/ohtu2017/wiki/mallivastaus-ja-arvosteluperusteet)
+* [Miniprojektin](https://github.com/mluukkai/ohtu2017/wiki/miniprojekti) lopputoimenpiteet
+  * [loppuraportti](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#edellisten-lis%C3%A4ksi-ryhm%C3%A4-laatii-projektin-kulusta-pienen-raportin-noin-2-sivua), deadline 9.5. klo 23.59
+  * [vertaisarvio](http://ohtustats2017.herokuapp.com/peer_reviews/new)
+* viimeisellä luennolla vierailleen Simo Råmanin [kalvot](https://github.com/mluukkai/ohtu2017/tree/master/misc/reaktor.pdf)
+* kurssin irc-kanava [#ohtu2017](http://chat.mibbit.com/?server=ircnet.eversible.com&channel=%23ohtu2017)
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
 ## Linkkejä
-* luentokalvot [1](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento2.pdf?raw=true) [3](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento3.pdf?raw=true) [4](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento4.pdf?raw=true) [5](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento5.pdf?raw=true) [6](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento6.pdf?raw=true) [7](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento7.pdf?raw=true) [8](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento8.pdf?raw=true) [9](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento9.pdf?raw=true) [10](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento10.pdf?raw=true)
-* laskarit: [1](https://github.com/mluukkai/ohtu2016/wiki/laskari-1) [2](https://github.com/mluukkai/ohtu2016/wiki/laskari-2) [3](https://github.com/mluukkai/ohtu2016/wiki/laskari-3) [4](https://github.com/mluukkai/ohtu2016/wiki/laskari-4) [5](https://github.com/mluukkai/ohtu2016/wiki/laskari-5) [6](https://github.com/mluukkai/ohtu2016/wiki/laskari-6) [7](https://github.com/mluukkai/ohtu2016/wiki/laskari-7)
-* luentoihin liittyvä koodi [8](https://github.com/mluukkai/ohtu2016/blob/master/web/luento8.md) [9](https://github.com/mluukkai/ohtu2016/blob/master/web/luento9.md) [java8](https://github.com/mluukkai/ohtu2016/blob/master/web/java8_esimerkkeja.md)
-* tehtävien palautus [http://ohtustats2016.herokuapp.com/](http://ohtustats2016.herokuapp.com/)
+* luentokalvot [1](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento2.pdf?raw=true) [3](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento3.pdf?raw=true) [4](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento4.pdf?raw=true) [5](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento5.pdf?raw=true) [6](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento6.pdf?raw=true) [7](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento7.pdf?raw=true) [8](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento8.pdf?raw=true) [9](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento9.pdf?raw=true) [10](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento10.pdf?raw=true)
+* laskarit: [1](https://github.com/mluukkai/ohtu2017/wiki/laskari-1) [2](https://github.com/mluukkai/ohtu2017/wiki/laskari-2) [3](https://github.com/mluukkai/ohtu2017/wiki/laskari-3) [4](https://github.com/mluukkai/ohtu2017/wiki/laskari-4) [5](https://github.com/mluukkai/ohtu2017/wiki/laskari-5) [6](https://github.com/mluukkai/ohtu2017/wiki/laskari-6) [7](https://github.com/mluukkai/ohtu2017/wiki/laskari-7)
+* luentoihin liittyvä koodi [8](https://github.com/mluukkai/ohtu2017/blob/master/web/luento8.md) [9](https://github.com/mluukkai/ohtu2017/blob/master/web/luento9.md) [java8](https://github.com/mluukkai/ohtu2017/blob/master/web/java8_esimerkkeja.md)
+* tehtävien palautus [http://ohtustats2017.herokuapp.com/](http://ohtustats2017.herokuapp.com/)
 
 
 ## Viikko 1
@@ -29,7 +29,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 * aiheina
   * johdanto, ohjelmistoprosessin vaiheet, prosessimallit
   * tekniset asiat: versionhallinnan ja buildhallinnan alkeet
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true)
+* [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true)
 * taustamateriaalia:
   * Martin Fowler The New Methodology [http://martinfowler.com/articles/newMethodology.html](http://martinfowler.com/articles/newMethodology.html)
   * Manifesto for Agile Software Development [http://agilemanifesto.org/](http://agilemanifesto.org/)
@@ -41,7 +41,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 * aiheina
   * ketterä/iteratiivinen ohjelmistoprosessi: scrum
   * design pattern of the day: dependency injection
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento2.pdf?raw=true)
+* [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento2.pdf?raw=true)
 * taustamaterialia:
   * <http://www.scrumprimer.org/scrumprimer20.pdf>
   * [http://www.scrumguides.org/](http://www.scrumguides.org/)
@@ -64,7 +64,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
     * vaatimusten kerääminen
     * vaatimusten dokumentointi: user storyt
     * estimointi
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento3.pdf?raw=true)
+* [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento3.pdf?raw=true)
 * taustamateriaalia
   * Sommerville: [Integrated requirements engineering: a tutorial](http://ieeexplore.ieee.org/search/srchabstract.jsp?tp=&arnumber=1377118&openedRefinements%3D*%26filter%3DAND%28NOT%284283010803%29%29%26searchField%3DSearch+All%26queryText%3DIntegrated+requirements+engineering%3A+a+tutorial)
   * **huom:** artikkeli downloadattavissa vain laitoksen verkosta. paikallinen kopio [täällä](https://www.cs.helsinki.fi/i/mluukkai/sommerville.pdf)
@@ -83,7 +83,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * ketterä vaatimustenhallinta ja projektisuunnittelu, osa 2:
     * iteration suunnittelu
     * edistymisen raportointi
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento4.pdf?raw=true)
+* [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento4.pdf?raw=true)
 * taustamateriaalia
   * [http://www.romanpichler.com/blog/product-backlog/making-the-product-backlog-deep/](http://www.romanpichler.com/blog/product-backlog/making-the-product-backlog-deep/)
   * [http://www.romanpichler.com/blog/product-backlog/grooming-the-product-backlog/](http://www.romanpichler.com/blog/product-backlog/grooming-the-product-backlog/)
@@ -110,7 +110,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
     * testauksen tasot (yksikkö-, integraatio- ja järjestelmätestaus)
     * testitapausten valinta
     * testauksen kattavuuden mittaus
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento5.pdf?raw=true)
+* [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento5.pdf?raw=true)
 * taustamateriaalia
   * [http://jamesshore.com/Agile-Book/pair_programming.html](http://jamesshore.com/Agile-Book/pair_programming.html)
   * [http://jamesshore.com/Agile-Book/collective_code_ownership.html](http://jamesshore.com/Agile-Book/collective_code_ownership.html)
@@ -126,7 +126,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
     * User Storyjen automatisoitu hyväksymätestaus
     * Continuous integration, continuous delivery, continuous deployment
     * tutkiva testaaminen
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento6.pdf?raw=true)
+* [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento6.pdf?raw=true)
 * taustamateriaalia
   * [http://jamesshore.com/Agile-Book/test_driven_development.html](http://jamesshore.com/Agile-Book/test_driven_development.html)
   * [http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd)
@@ -150,7 +150,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### miniprojektin aloitus
 
-* [https://github.com/mluukkai/ohtu2016/wiki/miniprojekti](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti)
+* [https://github.com/mluukkai/ohtu2017/wiki/miniprojekti](https://github.com/mluukkai/ohtu2017/wiki/miniprojekti)
 
 ## Viikko 4
 
@@ -159,7 +159,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 * aiheet
   * ohjelmiston arkkitehtuuri
   * arkkitehtuuri ketterissä menetelmissä
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento7.pdf?raw=true)
+* [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento7.pdf?raw=true)
 * taustamateriaalia
   * [http://msdn.microsoft.com/en-us/architecture/ff476940](http://msdn.microsoft.com/en-us/architecture/ff476940)
   * [http://jamesshore.com/Agile-Book/incremental_design.html](http://jamesshore.com/Agile-Book/incremental_design.html)
@@ -172,8 +172,8 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * ohjelmiston suunnittelu osa 1
     * oliosuunnittelun periaatteita
     * suunnittelumalleja: composed method, static factory, strategy, command, template method
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento8.pdf?raw=true)
-* [kalvoihin liittyvä koodi](https://github.com/mluukkai/ohtu2016/blob/master/web/luento8.md)
+* [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento8.pdf?raw=true)
+* [kalvoihin liittyvä koodi](https://github.com/mluukkai/ohtu2017/blob/master/web/luento8.md)
 * taustamateriaalia
   * [http://www.ibm.com/developerworks/java/library/j-eaed4/index.html](http://www.ibm.com/developerworks/java/library/j-eaed4/index.html)
   * [http://www.objectmentor.com/resources/articles/srp.pdf](http://www.objectmentor.com/resources/articles/srp.pdf)
@@ -200,8 +200,8 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
     * suunnittelumalleja: dekoraattori, komposiitti, proxy, adapteri, fasaadi, MVC, observer
     * domain driven design
     * DSL
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento9.pdf?raw=true)
-* [kalvoihin liittyvä koodi](https://github.com/mluukkai/ohtu2016/blob/master/web/luento9.md)
+* [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento9.pdf?raw=true)
+* [kalvoihin liittyvä koodi](https://github.com/mluukkai/ohtu2017/blob/master/web/luento9.md)
 * taustamateriaalia
   * [http://sourcemaking.com/design_patterns/decorator](http://sourcemaking.com/design_patterns/decorator)
   * [http://sourcemaking.com/design_patterns/builder](http://sourcemaking.com/design_patterns/builder)
@@ -224,7 +224,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
     * refaktorointi
   * käytetäänkö ketteriä menetelmiä ja toimivatko ne?
   * katsaus kokeen kannalta tärkeimpiin asioihin
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento10.pdf?raw=true)
+* [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento10.pdf?raw=true)
 * taustamateriaalia
   * [http://www.infoq.com/articles/technical-debt-levison](http://www.infoq.com/articles/technical-debt-levison)
   * [http://blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx](http://blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx)
@@ -263,7 +263,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### miniprojekti, loppudemot
 
-* miniprojektin neljännen sprintin demot ma, ti ja ke, ks <https://github.com/mluukkai/ohtu2016/wiki/Ohjelmistotuotanto-2016#ajankohtaista>
+* miniprojektin neljännen sprintin demot ma, ti ja ke, ks <https://github.com/mluukkai/ohtu2017/wiki/Ohjelmistotuotanto-2017#ajankohtaista>
 
 ## kurssikoe
 
