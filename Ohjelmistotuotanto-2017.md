@@ -10,9 +10,8 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
 ## Linkkejä
-* luentokalvot [1](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento2.pdf?raw=true) [3](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento3.pdf?raw=true) [4](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento4.pdf?raw=true) [5](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento5.pdf?raw=true) [6](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento6.pdf?raw=true) [7](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento7.pdf?raw=true) [8](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento8.pdf?raw=true) [9](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento9.pdf?raw=true) [10](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento10.pdf?raw=true)
-* laskarit: [1](https://github.com/mluukkai/ohtu2017/wiki/laskari-1) [2](https://github.com/mluukkai/ohtu2017/wiki/laskari-2) [3](https://github.com/mluukkai/ohtu2017/wiki/laskari-3) [4](https://github.com/mluukkai/ohtu2017/wiki/laskari-4) [5](https://github.com/mluukkai/ohtu2017/wiki/laskari-5) [6](https://github.com/mluukkai/ohtu2017/wiki/laskari-6) [7](https://github.com/mluukkai/ohtu2017/wiki/laskari-7)
-* luentoihin liittyvä koodi [8](https://github.com/mluukkai/ohtu2017/blob/master/web/luento8.md) [9](https://github.com/mluukkai/ohtu2017/blob/master/web/luento9.md) [java8](https://github.com/mluukkai/ohtu2017/blob/master/web/java8_esimerkkeja.md)
+* luentokalvot [1](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true) (https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento10.pdf?raw=true)
+* laskarit: [1](https://github.com/mluukkai/ohtu2017/wiki/laskari-1)
 * tehtävien palautus [http://ohtustats2017.herokuapp.com/](http://ohtustats2017.herokuapp.com/)
 
 
