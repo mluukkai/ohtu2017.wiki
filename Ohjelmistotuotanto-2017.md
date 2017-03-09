@@ -6,13 +6,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Ajankohtaista
 
-* [koe](https://github.com/mluukkai/ohtu2017/tree/master/misc/koe100516.pdf) korjattu, kurssin alustavat [tulokset](https://github.com/mluukkai/ohtu2017/tree/master/misc/tulos.pdf) 
-  * [arvosteluperusteet ja mallivastaukset](https://github.com/mluukkai/ohtu2017/wiki/mallivastaus-ja-arvosteluperusteet)
-* [Miniprojektin](https://github.com/mluukkai/ohtu2017/wiki/miniprojekti) lopputoimenpiteet
-  * [loppuraportti](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#edellisten-lis%C3%A4ksi-ryhm%C3%A4-laatii-projektin-kulusta-pienen-raportin-noin-2-sivua), deadline 9.5. klo 23.59
-  * [vertaisarvio](http://ohtustats2017.herokuapp.com/peer_reviews/new)
-* viimeisellä luennolla vierailleen Simo Råmanin [kalvot](https://github.com/mluukkai/ohtu2017/tree/master/misc/reaktor.pdf)
-* kurssin irc-kanava [#ohtu2017](http://chat.mibbit.com/?server=ircnet.eversible.com&channel=%23ohtu2017)
+* kurssin irc-kanava **#ohtu2017** telegram...
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
 ## Linkkejä
@@ -24,7 +18,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Viikko 1
 
-### luento 1: ma 14.3. B123 klo 14-16
+### luento 1: ma 13.3. B123 klo 14-16
 
 * aiheina
   * johdanto, ohjelmistoprosessin vaiheet, prosessimallit
@@ -36,7 +30,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * Version control [http://jamesshore.com/Agile-Book/version_control.html](http://jamesshore.com/Agile-Book/version_control.html)
   * Ten minute build [http://jamesshore.com/Agile-Book/ten_minute_build.html](http://jamesshore.com/Agile-Book/ten_minute_build.html)
 
-### luento 2: ti 15.3. CK112 klo 12-14
+### luento 2: ti 14.3. CK112 klo 12-14
 
 * aiheina
   * ketterä/iteratiivinen ohjelmistoprosessi: scrum
@@ -50,13 +44,11 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### Laskarit 1
 
-* [tehtävät](Laskari-1) deadline su 20.3. klo 23.59
+* [tehtävät](Laskari-1) deadline su 19.3. klo 23.59
 
 ## Viikko 2
 
-*HUOM: pääsisiloma 24.-30.3.*
-
-### luento 3: ma 21.3. B123 klo 14-16
+### luento 3: ma 20.3. B123 klo 14-16
 
 * aiheina
   * vaatimusmäärittely
@@ -74,7 +66,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * Rasmussen: The Agile Samurai, luvut 6-8
   * [http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/](http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/)
 
-### luento 4: ti 22.3. CK112 klo 12-14
+### luento 4: ti 21.3. CK112 klo 12-14
 
 * aiheina
   * vaatimusmäärittely
@@ -95,13 +87,11 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### Laskarit 2
 
-* [tehtävät](Laskari-2) deadline su 3.4. klo 23.59
+* [tehtävät](Laskari-2) deadline su 2.4. klo 23.59
 
 ## Viikko 3
 
-*HUOM: pääsisiloma 24.-30.3.*
-
-### luento 5: ma 4.4. B123 klo 14-16
+### luento 5: ma 27.3. B123 klo 14-16
 
 * aiheet
   * testaus, osa 1
@@ -118,7 +108,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * [http://c2.com/cgi/wiki?InternalAndExternalQuality](http://c2.com/cgi/wiki?InternalAndExternalQuality)
   * [http://en.wikipedia.org/wiki/Mutation_testing](http://en.wikipedia.org/wiki/Mutation_testing)
 
-### luento 6: ti 5.4. CK112 klo 12-14
+### luento 6: ti 28.3. CK112 klo 12-14
 
 * aiheet
   * testaus, osa 2
@@ -146,7 +136,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### laskarit
 
-* [tehtävät](Laskari-3) deadline su 10.4. klo 23.59
+* [tehtävät](Laskari-3) deadline su 2.4. klo 23.59
 
 ### miniprojektin aloitus
 
@@ -154,7 +144,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Viikko 4
 
-### luento 7: ma 11.4. B123 klo 14-16
+### luento 7: ma 3.4. B123 klo 14-16
 
 * aiheet
   * ohjelmiston arkkitehtuuri
@@ -166,7 +156,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * [http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture](http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture)
   * [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
 
-### luento 8: ti 12.4. CK112 klo 12-14
+### luento 8: ti 4.4. CK112 klo 12-14
 
 * aiheet
   * ohjelmiston suunnittelu osa 1
@@ -187,13 +177,15 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### Laskarit 4
 
-* [tehtävät](Laskari-4) deadline su 17.4. klo 23.59
+* [tehtävät](Laskari-4) deadline su 9.4. klo 23.59
 
 ### miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
 
 ## Viikko 5
 
-### luento 9: ma 18.4. B123 klo 14-17
+**HUOM:** pääsiäisloma 13.-19.4.
+
+### luento 9: ti 10.4. CK112 klo 12-14
 
 * aiheet
   * ohjelmiston suunnittelu osa 2
@@ -216,7 +208,15 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * <http://sourcemaking.com/design_patterns/facade>
   * <http://sourcemaking.com/design_patterns/observer>
 
-### luento 10: ti 19.4. CK112 klo 12-14
+### Laskarit 5
+
+* [tehtävät](Laskari-5) deadline su 23.4. klo 23.59
+
+### miniprojekti: sprintin 2 demo ja sprintin 3 suunnittelu
+
+## Viikko 6
+
+### luento 10: ti 25.4. CK112 klo 12-14
 
 * aiheet
   * ohjelmiston suunnittelu osa 3
@@ -236,30 +236,20 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * [http://sourcemaking.com/refactoring](http://sourcemaking.com/refactoring)
   * [Survey on agile and lean usage in Finnish software industry](http://dl.acm.org/citation.cfm?id=2372251.2372275&coll=DL&dl=GUIDE)
 
-### Laskarit 5
-
-* [tehtävät](Laskari-5) deadline su 24.4. klo 23.59
-
-### miniprojekti: sprintin 2 demo ja sprintin 3 suunnittelu
-
-## Viikko 6
-
-**viikolla ei luentoja**, mutta **ti 26.4. CK112 klo 12-14** kevään ohjelmistotuotantoprojektit kertovat työskentelyprosesseistaan
-
 ### Laskarit 6
 
-* [tehtävät](Laskari-6) deadline maanantaina 2.5. klo 23.59
+* [tehtävät](Laskari-6) deadline tiistaina 2.5. klo 23.59
 
 ### miniprojekti: sprintin 3 demo ja sprintin 4 suunnittelu
 
 ## Viikko 7
 
-**viikolla ei luentoja**, mutta **ti 3.5. CK112 klo 12-14** kevään ohjelmistotuotantoprojektien demotilaisuus
+**viikolla ei luentoja**
 
 
 ### Laskarit 7
 
-* [tehtävät](Laskari-7) deadline **maanantaina** 9.5. klo 23.59
+* [tehtävät](Laskari-7) deadline **maanantaina** 8.5. klo 23.59
 
 ### miniprojekti, loppudemot
 
@@ -267,4 +257,4 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## kurssikoe
 
-* Tiistaina 10.5. salissa A111 klo 16.00
+* Tiistaina 9.5. salissa A111 klo 16.00
