@@ -12,7 +12,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Linkkejä
 * luentokalvot [1](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true) 
-* laskarit: [1](https://github.com/mluukkai/ohtu2017/wiki/laskari-1)
+* laskarit: [1](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/1.md)
 * tehtävien palautus [http://ohtustats2017.herokuapp.com/](http://ohtustats2017.herokuapp.com/)
 
 
@@ -44,7 +44,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### Laskarit 1
 
-* [tehtävät](Laskari-1) deadline su 19.3. klo 23.59
+* [tehtävät](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/1.md) deadline su 19.3. klo 23.59
 
 ## Viikko 2
 
@@ -87,7 +87,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### Laskarit 2
 
-* [tehtävät](Laskari-2) deadline su 2.4. klo 23.59
+* [tehtävät](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/2.md) deadline su 2.4. klo 23.59
 
 ## Viikko 3
 
@@ -136,7 +136,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### laskarit
 
-* [tehtävät](Laskari-3) deadline su 2.4. klo 23.59
+* [tehtävät](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/3.md) deadline su 2.4. klo 23.59
 
 ### miniprojektin aloitus
 
@@ -177,7 +177,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### Laskarit 4
 
-* [tehtävät](Laskari-4) deadline su 9.4. klo 23.59
+* [tehtävät](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/4.md) deadline su 9.4. klo 23.59
 
 ### miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
 
@@ -210,7 +210,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### Laskarit 5
 
-* [tehtävät](Laskari-5) deadline su 23.4. klo 23.59
+* [tehtävät](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/5.md) deadline su 23.4. klo 23.59
 
 ### miniprojekti: sprintin 2 demo ja sprintin 3 suunnittelu
 
@@ -238,7 +238,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### Laskarit 6
 
-* [tehtävät](Laskari-6) deadline tiistaina 2.5. klo 23.59
+* [tehtävät](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/6.md) deadline tiistaina 2.5. klo 23.59
 
 ### miniprojekti: sprintin 3 demo ja sprintin 4 suunnittelu
 
@@ -249,7 +249,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### Laskarit 7
 
-* [tehtävät](Laskari-7) deadline **maanantaina** 8.5. klo 23.59
+* [tehtävät](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/7.md) deadline **maanantaina** 8.5. klo 23.59
 
 ### miniprojekti, loppudemot
 
