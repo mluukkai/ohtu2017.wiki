@@ -11,7 +11,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
 ## Linkkejä
-* luentokalvot [1](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true) 
+* luentokalvot [1](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento2.pdf?raw=true) 
 * laskarit: [1](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/1.md)
 * tehtävien palautus [http://ohtustats2017.herokuapp.com/](http://ohtustats2017.herokuapp.com/)
 
