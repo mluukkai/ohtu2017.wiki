@@ -1,1 +1,1 @@
-Welcome to the ohtu2017 wiki!
+https://github.com/mluukkai/ohtu2017/wiki/Ohjelmistotuotanto-2017
