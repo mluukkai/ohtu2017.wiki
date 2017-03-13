@@ -6,6 +6,8 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Ajankohtaista
 
+* ma 13.3. luento siirtynyt saliin B123
+* ti 14.3. luentoaika ja -paikka vaihtunut, luento on ti 14-16 salissa B123
 * kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto) joka sillataan irc-kanavalle *#ohtu2017* 
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
@@ -30,7 +32,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * Version control [http://jamesshore.com/Agile-Book/version_control.html](http://jamesshore.com/Agile-Book/version_control.html)
   * Ten minute build [http://jamesshore.com/Agile-Book/ten_minute_build.html](http://jamesshore.com/Agile-Book/ten_minute_build.html)
 
-### luento 2: ti 14.3. CK112 klo 12-14
+### luento 2: ti 14.3. **B123 klo 14-16**
 
 * aiheina
   * ketterä/iteratiivinen ohjelmistoprosessi: scrum
@@ -48,7 +50,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Viikko 2
 
-### luento 3: ma 20.3. B123 klo 14-16
+### luento 3: ma 20.3. CK112 klo 14-16
 
 * aiheina
   * vaatimusmäärittely
@@ -91,7 +93,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Viikko 3
 
-### luento 5: ma 27.3. B123 klo 14-16
+### luento 5: ma 27.3. CK112 klo 14-16
 
 * aiheet
   * testaus, osa 1
@@ -144,7 +146,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Viikko 4
 
-### luento 7: ma 3.4. B123 klo 14-16
+### luento 7: ma 3.4. CK112 klo 14-16
 
 * aiheet
   * ohjelmiston arkkitehtuuri
@@ -185,7 +187,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 **HUOM:** pääsiäisloma 13.-19.4.
 
-### luento 9: ti 10.4. CK112 klo 12-14
+### luento 9: ma 9.4. CK112 klo 14-16
 
 * aiheet
   * ohjelmiston suunnittelu osa 2
@@ -216,7 +218,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Viikko 6
 
-### luento 10: ti 25.4. CK112 klo 12-14
+### luento 10: ma 25.4. CK112 klo 14-16
 
 * aiheet
   * ohjelmiston suunnittelu osa 3
