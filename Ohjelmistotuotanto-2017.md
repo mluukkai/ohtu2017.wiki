@@ -20,7 +20,9 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Viikko 1
 
-### luento 1: ma 13.3. B123 klo 14-16 HUOM normaalista poikkeava aika!
+### luento 1: ma 13.3. B123 klo 14-16 
+
+**HUOM normaalista poikkeava aika!**
 
 * aiheina
   * johdanto, ohjelmistoprosessin vaiheet, prosessimallit
