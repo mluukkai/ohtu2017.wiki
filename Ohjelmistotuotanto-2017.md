@@ -6,6 +6,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 ## Ajankohtaista
 
+* ohjausta teht채vien tekoon to 12-14 ja pe 14-16 salissa B221
 * ma 13.3. luento siirtynyt saliin B123
 * ti 14.3. luentoaika ja -paikka vaihtunut, luento on ti 14-16 salissa B123
 * kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto) joka sillataan irc-kanavalle *#ohtu2017* 
