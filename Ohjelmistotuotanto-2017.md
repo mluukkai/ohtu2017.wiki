@@ -5,10 +5,10 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 **kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
-
+* **viikon 2 luentojen paikat ja ajat**
+  * ma 20.3. luento siirtynyt saliin B123
+  * ti 21.3. luentoaika ja -paikka vaihtunut, luento on ti 14-16 salissa B123
 * ohjausta tehtävien tekoon to 12-14 ja pe 14-16 salissa B221
-* ma 13.3. luento siirtynyt saliin B123
-* ti 14.3. luentoaika ja -paikka vaihtunut, luento on ti 14-16 salissa B123
 * kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto) joka sillataan irc-kanavalle *#ohtu2017* 
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
@@ -53,7 +53,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Viikko 2
 
-### luento 3: ma 20.3. CK112 klo 14-16
+### luento 3: ma 20.3. B123 klo 14-16
 
 * aiheina
   * vaatimusmäärittely
@@ -71,7 +71,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * Rasmussen: The Agile Samurai, luvut 6-8
   * [http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/](http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/)
 
-### luento 4: ti 21.3. CK112 klo 12-14
+### luento 4: ti 21.3. B123 klo 14-16
 
 * aiheina
   * vaatimusmäärittely
