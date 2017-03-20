@@ -92,7 +92,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 ### Laskarit 2
 
-* [teht채v채t](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/2.md) deadline su 2.4. klo 23.59
+* [teht채v채t](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/2.md) deadline su 26.3. klo 23.59
 
 ## Viikko 3
 
@@ -139,7 +139,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
   * [http://www.satisfice.com/articles/et-article.pdf](http://www.satisfice.com/articles/et-article.pdf)
   * [http://www.satisfice.com/articles/what_is_et.shtml](http://www.satisfice.com/articles/what_is_et.shtml)
 
-### laskarit
+### laskarit 3
 
 * [teht채v채t](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/3.md) deadline su 2.4. klo 23.59
 
