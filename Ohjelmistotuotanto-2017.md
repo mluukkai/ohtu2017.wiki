@@ -5,9 +5,9 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 **kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
-* **viikon 2 luentojen paikat ja ajat**
-  * ma 20.3. luento siirtynyt saliin B123
-  * ti 21.3. luentoaika ja -paikka vaihtunut, luento on ti 14-16 salissa B123
+* **viikosta 3 alkaen luennot palaavat normaaleihin aikoihin ja saleihin**
+  * ma 14-16 CK112
+  * ti 12-14 CK112
 * ohjausta tehtävien tekoon to 12-14 ja pe 14-16 salissa B221
 * kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto) joka sillataan irc-kanavalle *#ohtu2017* 
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
