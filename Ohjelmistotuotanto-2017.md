@@ -5,6 +5,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 **kurssin opetusj채rjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
+* [Miniprojektit alkavat](https://github.com/mluukkai/ohtu2017/wiki/Miniprojekti)
 * **viikosta 3 alkaen luennot palaavat normaaleihin aikoihin ja saleihin**
   * ma 14-16 CK112
   * ti 12-14 CK112
@@ -143,7 +144,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 ### miniprojektin aloitus
 
-* [https://github.com/mluukkai/ohtu2017/wiki/miniprojekti](https://github.com/mluukkai/ohtu2017/wiki/miniprojekti)
+* https://github.com/mluukkai/ohtu2017/wiki/Miniprojekti
 
 ## Viikko 4
 
