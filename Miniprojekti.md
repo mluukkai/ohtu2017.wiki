@@ -1,6 +1,6 @@
 ## Ajankohtaista
 
-* [sprintin 1 asiakastapaamisen varaus](https://docs.google.com/document/d/1YfrhtcZt9n19NWn44HIjgnbkudxjDk_jeq9JR2YxshQ/edit)
+* [sprintin 1 asiakastapaamisen varaus](https://docs.google.com/document/d/1moN0xhzb2Q_Q9miRqJUAc3P70feeppvca9UvJZrl-JU/edit?usp=sharing)
 * [projektien rekisteröinti](http://ohtustats2017.herokuapp.com/miniprojects)
 * [sprintin 1 arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita)
 
@@ -19,7 +19,7 @@
 
 * Ryhmä muodostetaan "spontaanisti", ma 27.3. ja ti 28.3. luennolla tai tulemalla paikalle xxx, xxx tai xxx
 * Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä [tänne](http://ohtustats2017.herokuapp.com/miniprojects)
-* ryhmä varaa ajan asiakastapaamiselle täältä <linkki>
+* ryhmä varaa ajan esnimmäiselle asiakastapaamiselle täältä <https://docs.google.com/document/d/1moN0xhzb2Q_Q9miRqJUAc3P70feeppvca9UvJZrl-JU/edit?usp=sharing>
 * asiakastapaamisia pidetään keskiviikkona, torstaina ja perjantaina
 * kun tulet asiakastapaamiseen, sinun tulee tuntea viikolla 2 käsitellyt termit **User story, Product backlog ja Sprint backlog** 
 
@@ -28,13 +28,13 @@
 ### viikko 3 (4-8.4)
 
 * ryhmä muodostuu/muodostetaan
-* ryhmät tapaavat asiakkaan (k3-pe)
-  * tapaamisaikojen varaaminen [täällä](https://docs.google.com/document/d/1iF7-T3dVkNs-q8H8IwtwIJlvn0E-IcDPLLwh8e8Mdno/edit?usp=sharing)
+* ryhmät tapaavat asiakkaan (ke-pe)
+  * tapaamisaikojen varaaminen [täällä](https://docs.google.com/document/d/1moN0xhzb2Q_Q9miRqJUAc3P70feeppvca9UvJZrl-JU/edit?usp=sharing)
 * asiakaspalaverin pohjalta ryhmä tekee alustavan product backlogin ja sopii asiakkaan kanssa ensimmäisen sprintin tavoitteesta
 * ryhmä suunnittelee ensimmäisen sprintin ja aloittaa työskentelyn
   * sprintin suunnittelun tuloksena ryhmä tekee sprint backlogin
 * sprintin 1 [arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita)
-* ryhmät varaavat tapaamisen seuraavien viikkojen asiakastapaamisille
+* ryhmät varaavat tapaamisen sprinttien 2-4 asiakastapaamisille
   * tapaamisaikojen varaaminen [täältä]()
 
 ## Toteutettava ohjelmisto
@@ -54,7 +54,8 @@
   * User storyt jaetaan sprintin suunnittelussa teknisen tason tehtäviksi
   * ryhmä tekee päivittäin jäljellä olevan työajan arviointia ja dokumentoi tämän Sprintin Burndown-käyränä
   * Koodi on talletettu GitHub:iin 
-* Ryhmä toteuttaa jatkuvaa integraatiota (Continuous Integration) <https://travis-ci.org/> 
+* Ryhmä toteuttaa jatkuvaa integraatiota (Continuous Integration) 
+  * <https://travis-ci.org/> 
 
 missä formaatissa product backlog ja sprint backlog pidetään?
 
