@@ -1,0 +1,85 @@
+## Ajankohtaista
+
+* [sprintin 1 asiakastapaamisen varaus](https://docs.google.com/document/d/1YfrhtcZt9n19NWn44HIjgnbkudxjDk_jeq9JR2YxshQ/edit)
+* [projektien rekisteröinti](http://ohtustats2017.herokuapp.com/miniprojects)
+* [sprintin 1 arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita)
+
+## Johdanto
+
+* Kurssin viikoilla 3-7 tehdään miniprojekti
+* **kurssin läpipääsy edellyttää hyväksyttyä osallistumista miniprojektiin**
+  * miniprojektiin osallistuminen ei ole välttämätöntä jos täytät työkokemuksen perusteella tapahtuvan Ohjelmistotuotantoprojektin hyväksiluvun edellyttävät kriteerit ks. kohta "Laaja suoritus" [sivulta](http://www.cs.helsinki.fi/opiskelu/tietotekniikka-alan-ty-kokemus-opintosuorituksena) 
+  * jos "hyväksiluet" miniprojektin työkokemuksella, kerro asiasta välittömästi emailitse
+* Projekti tehdään noin 4-5 hengen ryhmissä
+* Projektissa ohjelmoidaan jonkin verran, pääpaino ei kuitenkaan ole ohjelmoinnissa vaan "prosessin" (tästä lisää myöhemmin) noudattamisessa
+* **jokaisen ryhmän jäsenen on tarkoitus tehdä kunkin sprintin aikana töitä noin 4 tuntia projektin eteen**
+* ryhmä tekee kussakin sprintissä sen minkä se sprinttiin varatussa ajassa pystyy tekemään, ei enempää eikä vähempää
+
+## Ryhmän muodostaminen
+
+* Ryhmä muodostetaan "spontaanisti", ma 27.3. ja ti 28.3. luennolla tai tulemalla paikalle xxx, xxx tai xxx
+* Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä [tänne](http://ohtustats2017.herokuapp.com/miniprojects)
+* ryhmä varaa ajan asiakastapaamiselle täältä <linkki>
+* asiakastapaamisia pidetään keskiviikkona, torstaina ja perjantaina
+* kun tulet asiakastapaamiseen, sinun tulee tuntea viikolla 2 käsitellyt termit **User story, Product backlog ja Sprint backlog** 
+
+## Työn eteneminen
+
+### viikko 3 (4-8.4)
+
+* ryhmä muodostuu/muodostetaan
+* ryhmät tapaavat asiakkaan (k3-pe)
+  * tapaamisaikojen varaaminen [täällä](https://docs.google.com/document/d/1iF7-T3dVkNs-q8H8IwtwIJlvn0E-IcDPLLwh8e8Mdno/edit?usp=sharing)
+* asiakaspalaverin pohjalta ryhmä tekee alustavan product backlogin ja sopii asiakkaan kanssa ensimmäisen sprintin tavoitteesta
+* ryhmä suunnittelee ensimmäisen sprintin ja aloittaa työskentelyn
+  * sprintin suunnittelun tuloksena ryhmä tekee sprint backlogin
+* sprintin 1 [arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita)
+* ryhmät varaavat tapaamisen seuraavien viikkojen asiakastapaamisille
+  * tapaamisaikojen varaaminen [täältä]()
+
+## Toteutettava ohjelmisto
+
+* asiakkaan visio tuotteesta [täällä](https://github.com/mluukkai/ohtu2017/wiki/miniprojekti-speksi)
+* vaatimukset sovitaan ja niitä tarkennetaan viikoittaisissa palavereissa
+
+## Tekniset ja prosessiin liittyvät vaatimukset
+
+* Ryhmä laatii yhdessä asiakkaan kanssa Product backlogin
+  * Vaatimukset kirjataan backlogiin User story:inä
+* Sprintin suunnittelussa ryhmä sitoutuu toteuttamaan Backlogin kärjessä olevat User storyt
+  * jokaisen ryhmäläisen "työaika" on 4 tuntia viikossa
+    * työajan ylittävä sankarikoodaus ei ole suositeltavaa, se on jopa kiellettyä
+  * ryhmä sitoutuu ainoastaan niihin User storyihin, jotka se kuvittelee kykenevänsä toteuttamaan sprintissä alla olevan **Definition of Donen** mukaan
+* ryhmä ylläpitää Sprint Backlogia
+  * User storyt jaetaan sprintin suunnittelussa teknisen tason tehtäviksi
+  * ryhmä tekee päivittäin jäljellä olevan työajan arviointia ja dokumentoi tämän Sprintin Burndown-käyränä
+  * Koodi on talletettu GitHub:iin 
+* Ryhmä toteuttaa jatkuvaa integraatiota (Continuous Integration) <https://travis-ci.org/> 
+
+missä formaatissa product backlog ja sprint backlog pidetään?
+
+* esim. Google Docs -spreadsheetinä, mallia voi ottaa seuraavista:
+ * <http://www.mountaingoatsoftware.com/scrum/sprint-backlog>
+ * erään ohtuprojektin [backlogit](https://docs.google.com/spreadsheet/ccc?key=0Aul6gm-diqbXdExfcHh0R1RGb18zbUMyblZvR09TUXc&usp=drive_web#gid=1)
+* **Ryhmä lisää linkit backlogeihin, travisiin ja sovelluksen toimivaan versioon (jos sovellus on verkossa) miniprojektin Github-repositorion readmeen**
+
+### definition of done
+
+* User storyille on määriteltävä hyväksymäkriteerit, jotka dokumentoidaan [Cucumberin](https://github.com/mluukkai/ohtu2017/blob/master/web/cucumber.md) featureiksi
+* Toteututun koodin testikattavuus tulee olla mielellään 100% (rivikattavuus)
+* Asiakas pääsee näkemään koko ajan koodin ja testien tilanteen CI-palvelimelta
+* koodin ylläpidettävyyden tulee olla mahdollisimman hyvä
+  * järkevä nimeäminen
+  * järkevä/selkeä ja perusteltu arkkitehtuuri
+  * hyvän oliosuunnittelun periaatteita (luennot 7 ja 8) tulee noudattaa
+
+## Työn arvostelu
+
+* miniprojektista saa maksimissaan 10 kurssipistettä (muut laskarit 10 pistettä ja koe 20 pistettä)
+ * sprinteistä 1, 2 on jaossa 2 kurssipistettä, sprintistä 3 ja 4 jaossa 2.5 kurssipistettä
+ * ensisijainen arvostelukriteeti on ohjelmaan toteutettujen featureiden laatu, tasainen eteneminen ja prosessin seuraaminen (ks. edellinen luku)
+ * ryhmän pisteiden lisäksi jaossa on henkilökohtaiseen suoritukseen perustuva piste, joka voi myös olla negatiivinen (ks tarkemmin [täältä](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#henkilökohtainen-suoriutuminen--1-0-1p-poikkeustapauksissa--2-tai-2p-mahdollinen)) , eli passiivinen osallistuminen ryhmään ei tuo automaattisesti samoja pisteitä kuin aktiivisille ryhmäläisille 
+
+Täysiin pisteisiin kunkin viikon sprintissä vaaditaan kaikkien "Tekniset ja prosessiin liittyvät vaatimukset"-kohdassa mainittujen asioiden noudattamista
+
+Tarkemmat sprinteittäiset arvosteluperusteet [täällä](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita)
