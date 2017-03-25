@@ -78,8 +78,8 @@ missä formaatissa product backlog ja sprint backlog pidetään?
 * miniprojektista saa maksimissaan 10 kurssipistettä (muut laskarit 10 pistettä ja koe 20 pistettä)
  * sprinteistä 1, 2 on jaossa 2 kurssipistettä, sprintistä 3 ja 4 jaossa 2.5 kurssipistettä
  * ensisijainen arvostelukriteeti on ohjelmaan toteutettujen featureiden laatu, tasainen eteneminen ja prosessin seuraaminen (ks. edellinen luku)
- * ryhmän pisteiden lisäksi jaossa on henkilökohtaiseen suoritukseen perustuva piste, joka voi myös olla negatiivinen (ks tarkemmin [täältä](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#henkilökohtainen-suoriutuminen--1-0-1p-poikkeustapauksissa--2-tai-2p-mahdollinen)) , eli passiivinen osallistuminen ryhmään ei tuo automaattisesti samoja pisteitä kuin aktiivisille ryhmäläisille 
+ * ryhmän pisteiden lisäksi jaossa on henkilökohtaiseen suoritukseen perustuva piste, joka voi myös olla negatiivinen (ks tarkemmin [täältä](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#henkilökohtainen-suoriutuminen--1-0-1p-poikkeustapauksissa--2-tai-2p-mahdollinen)), eli passiivinen osallistuminen ryhmään ei tuo automaattisesti samoja pisteitä kuin aktiivisille ryhmäläisille 
 
-Täysiin pisteisiin kunkin viikon sprintissä vaaditaan kaikkien "Tekniset ja prosessiin liittyvät vaatimukset"-kohdassa mainittujen asioiden noudattamista
+Täysiin pisteisiin kunkin viikon sprintissä vaaditaan kaikkien [Tekniset ja prosessiin liittyvät vaatimukset](https://github.com/mluukkai/ohtu2017/wiki/Miniprojekti#tekniset-ja-prosessiin-liittyvät-vaatimukset)-kohdassa mainittujen asioiden noudattamista
 
 Tarkemmat sprinteittäiset arvosteluperusteet [täällä](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita)
