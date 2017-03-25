@@ -1,0 +1,56 @@
+## Ensimmäisen sprintin arvosteluperusteet:
+
+Projekti tulee olla rekisteröity osoitteeseen [http://ohtustats2017.herokuapp.com/miniprojects](http://ohtustats2017.herokuapp.com/miniprojects)
+
+Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laittaa projektin githubin README:hen!
+
+### Täysiin pisteisiin (2p) vaaditaan:
+
+* product backlog 
+  * backlog on DEEP (storyjä ei tarvitse estimoida)
+* sprintin 1 backlog
+  * sprintiin valitut user storyt jaettu teknisen tason taskeiksi
+  * päivittäinen jäjellä oleva työmäärä arvioitu taskeittain
+  * burndown-käyrä olemassa
+* sprintiin 1 valittujen storyjen hyväksymisehdot kirjattu
+* testaus
+  * kaikki toteutettu koodi melko kattavasti testattua
+  * yksikkötestit
+  * ainakin jossain storyssä hyväksymäehtojen testausta (cucumber)	
+* jatkuva integraatio
+  * koodi githubissa
+  * travis suorttaa ainakin yksikkötestit
+* definition of done kirjattu eksplisiittisesti
+* toteutus
+  * suurin osa sprintin tavoitteeseen sovituista storyistä toteutettu Definition of donen mukaisella tasolla
+* työtä tehty tasaisesti
+  * kaikki ei saa olla yhtenä päivänä tehty
+* toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti1) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). Jos kyseessä ei ole websovellus, releaseen liitetään projektin ajettava jar-tiedosto
+
+## Sprintin 2 arvosteluperusteet
+
+### Täysiin pisteisiin (2p) vaaditaan:
+
+tbd
+
+## Sprintin 3 arvosteluperusteet
+
+### Täysiin pisteisiin (2.5p) vaaditaan:
+
+tbd
+
+## Sprintin 4 arvosteluperusteet
+
+### Täysiin pisteisiin (2.5p) vaaditaan:
+
+tbd
+
+## henkilökohtainen suoriutuminen -1, 0, 1p (poikkeustapauksissa -2 tai 2p mahdollinen)
+
+* henkilökohtaisen pisteen saa jos on parhaan kykynsä mukaan edistänyt ryhmän toimintaa
+  * tehnyt koko projektin ajan korkealla laadulla ne asiat mihin on lupautunut
+  * pysynyt aina aikatauluissa
+  * ylläpitänyt hyvää henkeä ja pyrkinyt ratkaisemaan konflikteja ja ongelmia
+* henkilökohtaiset pisteet perustuvat vertaisarvioon ja githubcommitien perusteella arvioituihin tuotoksiin
+* henkilökohtaisen pisteen edellytys on siis tasaisesti ja luotettavasti koko projektin ajan jatkunut työskentely
+  * sankarikoodauksella ei voi kompensoida muuten puutteellista ryhmätyöskentelyä
