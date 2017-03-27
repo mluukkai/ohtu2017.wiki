@@ -17,7 +17,7 @@
 
 ## Ryhmän muodostaminen
 
-* Ryhmä muodostetaan "spontaanisti", ma 27.3. ja ti 28.3. luennolla tai tulemalla paikalle ke 16.00 saliin x, to klo 10.00 saliin y tai perjantaina klo 11.00 saliin z
+* Ryhmä muodostetaan "spontaanisti", ma 27.3. ja ti 28.3. luennolla tai tulemalla paikalle ke 16.00 saliin C220, to klo 10.00 saliin C220 tai perjantaina klo 11.00 saliin C220
 * Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä [tänne](http://ohtustats2017.herokuapp.com/miniprojects)
 * ryhmä varaa ajan esnimmäiselle asiakastapaamiselle täältä <https://docs.google.com/document/d/1moN0xhzb2Q_Q9miRqJUAc3P70feeppvca9UvJZrl-JU/edit?usp=sharing>
 * asiakastapaamisia pidetään keskiviikkona, torstaina ja perjantaina
