@@ -21,7 +21,7 @@
 
 * Ryhmä muodostetaan "spontaanisti", ma 27.3. ja ti 28.3. luennolla tai tulemalla paikalle ke 16.00 saliin C220, to klo 10.00 saliin C220 tai perjantaina klo 11.00 saliin C220
 * Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä [tänne](http://ohtustats2017.herokuapp.com/miniprojects)
-* ryhmä varaa ajan esnimmäiselle asiakastapaamiselle [täältä](https://docs.google.com/document/d/1moN0xhzb2Q_Q9miRqJUAc3P70feeppvca9UvJZrl-JU/edit?usp=sharing)
+* ryhmä varaa ajan ensimmäiselle asiakastapaamiselle [täältä](https://docs.google.com/document/d/1moN0xhzb2Q_Q9miRqJUAc3P70feeppvca9UvJZrl-JU/edit?usp=sharing)
 * asiakastapaamisia pidetään keskiviikkona, torstaina ja perjantaina
 * **HUOM** ensimmäisen viikon asiakastapaamiset alkavat tasalta, (ei siis normaaliin tapaan 15 yli) ja **tilaisuuksiin ei voi tulla myöhässä**
 * kun tulet asiakastapaamiseen, sinun tulee tuntea viikolla 2 käsitellyt termit **User story, Product backlog ja Sprint backlog** 
