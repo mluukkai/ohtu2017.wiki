@@ -159,6 +159,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * [http://msdn.microsoft.com/en-us/architecture/ff476940](http://msdn.microsoft.com/en-us/architecture/ff476940)
   * [http://jamesshore.com/Agile-Book/incremental_design.html](http://jamesshore.com/Agile-Book/incremental_design.html)
   * [http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture](http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture)
+  * http://alistair.cockburn.us/Walking+skeleton
   * [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
 
 ### luento 8: ti 4.4. CK112 klo 12-14
