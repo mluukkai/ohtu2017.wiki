@@ -27,7 +27,7 @@
 
 ## Työn eteneminen
 
-### viikko 3 (4-8.4)
+### viikko 3 (27-31.3)
 
 * ryhmä muodostuu/muodostetaan
 * ryhmät tapaavat asiakkaan (ke-pe)
@@ -38,6 +38,26 @@
 * sprintin 1 [arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita)
 * ryhmät varaavat tapaamisen sprinttien 2-4 asiakastapaamisille
   * tapaamisaikojen varaaminen [täältä](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
+
+### viikko 4 (3-7.4)
+
+* sprintin 1 demo ja sprintin 2 suunnittelu 
+  * [aikataulu]
+
+### viikko 5 (10-12.4 ja 20-11.4)
+
+* sprintin 2 demo ja sprintin 3 suunnittelu 
+  * [aikataulu]
+  * **HUOM** keskiviikon ryhmillä 12.4. ja muilla vasta pääsiäisen jälkeen
+
+### viikko 6 (24-28.4)
+
+* sprintin 3 demo ja sprintin 4 suunnittelu 
+  * [aikataulu]
+
+### viikko 7 (2-5.5)
+
+* loppudemot 
 
 ## Toteutettava ohjelmisto
 
