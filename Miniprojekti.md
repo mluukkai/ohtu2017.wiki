@@ -1,6 +1,5 @@
 ## Ajankohtaista
 
-* [sprintin 1 asiakastapaamisen varaus](https://docs.google.com/document/d/1moN0xhzb2Q_Q9miRqJUAc3P70feeppvca9UvJZrl-JU/edit?usp=sharing)
 * [projektien rekisteröinti](http://ohtustats2017.herokuapp.com/miniprojects)
 * [sprintin 1 arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita)
 * [sprinttien 2-4 asiakastapaamisten ajanvaraus](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
