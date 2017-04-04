@@ -42,7 +42,7 @@
 ### viikko 4 (3-7.4)
 
 * sprintin 1 demo ja sprintin 2 suunnittelu 
-  * [aikataulu]
+  * [aikataulu](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
 
 #### asiakkaan toive sprinttiin 2
 
@@ -58,13 +58,13 @@
 ### viikko 5 (10-12.4 ja 20-11.4)
 
 * sprintin 2 demo ja sprintin 3 suunnittelu 
-  * [aikataulu]
+  * [aikataulu](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
   * **HUOM** keskiviikon ryhmillä 12.4. ja muilla vasta pääsiäisen jälkeen
 
 ### viikko 6 (24-28.4)
 
 * sprintin 3 demo ja sprintin 4 suunnittelu 
-  * [aikataulu]
+  * [aikataulu](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
 
 ### viikko 7 (2-5.5)
 
