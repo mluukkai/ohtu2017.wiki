@@ -31,7 +31,19 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laitt
 
 ### Täysiin pisteisiin (2p) vaaditaan:
 
-tbd
+* kattava testaus yksikkö- ja storytasolla
+* product backlog asiallisessa kunnossa
+  * sisältää user storyt priorisoituna
+  * estimointia ei vaadita
+* sprint backlog asiallisessa kunnossa
+  * sisältää valittujen storyen toteuttamiseen edellytettävät taskit
+  * taskien jäljelläolevaa työtä on arvioitu lähes päivittäin
+* sprintin burndown olemassa 
+* jatkuva integraatio
+* työtä on tehty tasaisesti
+* saadaan tehtyä bibtex, joka toimii latexin kanssa yhteen projektisivun esimerkillä,
+formaatit article, book, inproceedings tuettuina
+* toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti2) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). Jos kyseessä on konsolisovellus, releaseen liitetään projektin ajettava jar-tiedosto
 
 ## Sprintin 3 arvosteluperusteet
 
