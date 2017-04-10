@@ -191,7 +191,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 **HUOM:** p채채si채isloma 13.-19.4.
 
-### luento 9: ma 9.4. CK112 klo 14-16
+### luento 9: ma 10.4. CK112 klo 14-16
 
 * aiheet
   * ohjelmiston suunnittelu osa 2
@@ -222,7 +222,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 ## Viikko 6
 
-### luento 10: ma 25.4. CK112 klo 14-16
+### luento 10: ma 24.4. CK112 klo 14-16
 
 * aiheet
   * ohjelmiston suunnittelu osa 3
