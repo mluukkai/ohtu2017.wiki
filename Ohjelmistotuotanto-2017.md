@@ -259,7 +259,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 ### miniprojekti, loppudemot
 
-* miniprojektin nelj채nnen sprintin demot ma, ti ja ke, ks <https://github.com/mluukkai/ohtu2017/wiki/Ohjelmistotuotanto-2017#ajankohtaista>
+* miniprojektin nelj채nnen sprintin demot ks <https://github.com/mluukkai/ohtu2017/wiki/Ohjelmistotuotanto-2017#ajankohtaista>
 
 ## kurssikoe
 
