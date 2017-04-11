@@ -47,9 +47,10 @@ formaatit article, book, inproceedings tuettuina
 
 ## Sprintin 3 arvosteluperusteet
 
-### Täysiin pisteisiin (2.5p) vaaditaan:
-
-tbd
+Samat vaatimukset kuin edellisessä sprintissä. Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
+* prosessi (backlogit, työ etenee tasaisesti, release) 1p
+* testaus (yksikkö- ja storytasolla) ja jatkuva integraatio 1p  
+* asiakkaan toivoma toiminnallisuus 0.5p
 
 ## Sprintin 4 arvosteluperusteet
 
