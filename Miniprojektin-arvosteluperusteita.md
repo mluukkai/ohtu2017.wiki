@@ -47,7 +47,11 @@ formaatit article, book, inproceedings tuettuina
 
 ## Sprintin 3 arvosteluperusteet
 
-Samat vaatimukset kuin edellisessä sprintissä. Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
+Samat vaatimukset kuin edellisessä sprintissä. Lisäyksenä seuraava
+* projektin readme-tiedostossa on oltava ohjeet sovelluksen käynnistämistä varten
+  * jos kyse web-sovelluksesta, riittää sovelluksen osoite
+  * jos sovellus suoritetaan komentoriviltä, tulee käynnistysohjeen myös kertoa mistä ohjelman uusimman version _jar_-tiedosto 
+Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
 * prosessi (backlogit, työ etenee tasaisesti, release) 1p
 * testaus (yksikkö- ja storytasolla) ja jatkuva integraatio 1p  
 * asiakkaan toivoma toiminnallisuus 0.5p
