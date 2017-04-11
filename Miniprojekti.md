@@ -1,8 +1,8 @@
 ## Ajankohtaista
 
 * [projektien rekisteröinti](http://ohtustats2017.herokuapp.com/miniprojects)
-* [sprintin 1 arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita)
 * [sprintin 2 arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#sprintin-2-arvosteluperusteet)
+* [sprintin 3 arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#sprintin-3-arvosteluperusteet)
 * [sprinttien 2-4 asiakastapaamisten ajanvaraus](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
 
 
