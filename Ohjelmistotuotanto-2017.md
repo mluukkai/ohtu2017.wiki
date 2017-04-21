@@ -6,16 +6,13 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Ajankohtaista
 * [Miniprojektit](https://github.com/mluukkai/ohtu2017/wiki/Miniprojekti) käynnissä
-* **viikosta 3 alkaen luennot palaavat normaaleihin aikoihin ja saleihin**
-  * ma 14-16 CK112
-  * ti 12-14 CK112
 * ohjausta tehtävien tekoon to 12-14 ja pe 14-16 salissa B221
 * kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto) joka sillataan irc-kanavalle *#ohtu2017* 
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
 ## Linkkejä
-* luentokalvot [1](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento2.pdf?raw=true) [3](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento3.pdf?raw=true) [4](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento4.pdf?raw=true) [5](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento5.pdf?raw=true) [6](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento6.pdf?raw=true) [7](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento7.pdf?raw=true) [8](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento8.pdf?raw=true) 
+* luentokalvot [1](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento2.pdf?raw=true) [3](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento3.pdf?raw=true) [4](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento4.pdf?raw=true) [5](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento5.pdf?raw=true) [6](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento6.pdf?raw=true) [7](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento7.pdf?raw=true) [8](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento8.pdf?raw=true) [9](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento9.pdf?raw=true) [10](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento10.pdf?raw=true)
 * luentoihin liittyvä koodi: [luento8](https://github.com/mluukkai/ohtu2017/blob/master/web/luento8.md) [luento9](https://github.com/mluukkai/ohtu2017/blob/master/web/luento9.md) [java8](https://github.com/mluukkai/ohtu2017/blob/master/web/java8_esimerkkeja.md)
 * laskarit: [1](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/1.md) [2](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/2.md) [3](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/3.md) [4](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/4.md) [5](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/5.md) [6](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/6.md)
   * **Huom:** viikon 6 [laskarit](https://github.com/mluukkai/ohtu2017/blob/master/laskarit/6.md) on julkaistu pääsiäisen kunniaksi jo nyt vaikka laskarin 5 deadlinekin on vasta pääsiäisen jälkeen su 23.4.
