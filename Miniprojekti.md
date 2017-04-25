@@ -1,6 +1,6 @@
 ## Ajankohtaista
 
-* Miniprojektien loppudemot ti 2.5. 12-14, ke 3.5. 14-16 ja to 3.5. 14-16, ilmoittautuminen [tänne](https://docs.google.com/document/d/1Or70YbBnLWY2x5z6rCr31__MMwYDjlRqJ2pOGnHS_Xw/edit#heading=h.oy97czxw76sb)
+* **Varatkaa aika miniprojektinne loppudemolle!** Vaihtoehdot: ti 2.5. 12-14, ke 3.5. 14-16 ja to 3.5. 14-16, ilmoittautuminen [tänne](https://docs.google.com/document/d/1Or70YbBnLWY2x5z6rCr31__MMwYDjlRqJ2pOGnHS_Xw/edit#heading=h.oy97czxw76sb)
 * [sprintin 3 arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#sprintin-3-arvosteluperusteet)
 * [sprintin 4 arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#sprintin-4-arvosteluperusteet)
 * [sprinttien 2-4 asiakastapaamisten ajanvaraus](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
@@ -42,12 +42,12 @@
 
 ### viikko 4 (3-7.4)
 
-* sprintin 1 demo ja sprintin 2 suunnittelu 
-  * [aikataulu](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
+* Sprintin 1 demo ja sprintin 2 suunnittelu 
+* [Asiakastapaamisten aikataulu](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
 
-#### asiakkaan toive sprinttiin 2
+#### Asiakkaan toive sprinttiin 2
 
-* toisen sprintin jälkeen tulee ohjelman kyetä tuottamaan bibtex-tiedosto, joka toimii yhteen osoitteessa
+* Toisen sprintin jälkeen tulee ohjelman kyetä tuottamaan bibtex-tiedosto, joka toimii yhteen osoitteessa
        [https://github.com/mluukkai/ohtu2013/blob/master/ohtu-bibtex.zip?raw=true](https://github.com/mluukkai/ohtu2013/blob/master/ohtu-bibtex.zip?raw=true) olevan latex-dokumentin kanssa
 * dokumentti "käännetään" suorittamalla komennot <code>pdflatex paper; bibtex paper; pdflatex paper; pdflatex paper</code>
 * tämän jälkeen tiedostossa __paper.pdf__ tulisi kaikkien lähdeviitteiden toimia, eli tiedostosta ei saa löytyä yhtään [?]:tä
@@ -58,23 +58,26 @@
 
 ### viikko 5 (10-12.4 ja 20-21.4)
 
-* sprintin 2 demo ja sprintin 3 suunnittelu 
-  * [aikataulu](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
-  * **HUOM** keskiviikon ryhmillä 12.4. ja muilla vasta pääsiäisen jälkeen
+* Sprintin 2 demo ja sprintin 3 suunnittelu 
+* [Asiakastapaamisten aikataulu](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
+* **HUOM** keskiviikon ryhmillä 12.4. ja muilla vasta pääsiäisen jälkeen
 
 ### viikko 6 (24-28.4)
 
-* sprintin 3 demo ja sprintin 4 suunnittelu 
-  * [aikataulu](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
+* Sprintin 3 demo ja sprintin 4 suunnittelu 
+* [Asiakastapaamisten aikataulu](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
+* [Sprintin 3 arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#sprintin-3-arvosteluperusteet)
 
 ### viikko 7 (2-5.5)
 
-* loppudemot 
+* Sprint 4 demot (=loppudemot)
+* Loppudemojen aikataulu ti 2.5. 12-14, ke 3.5. 14-16 ja to 3.5. 14-16, **ilmoittautuminen** [tänne](https://docs.google.com/document/d/1Or70YbBnLWY2x5z6rCr31__MMwYDjlRqJ2pOGnHS_Xw/edit#heading=h.oy97czxw76sb)
+* [Sprintin 4 arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#sprintin-4-arvosteluperusteet)
 
 ## Toteutettava ohjelmisto
 
-* asiakkaan visio tuotteesta [täällä](https://github.com/mluukkai/ohtu2017/wiki/miniprojekti-speksi)
-* vaatimukset sovitaan ja niitä tarkennetaan viikoittaisissa palavereissa
+* Asiakkaan visio tuotteesta [täällä](https://github.com/mluukkai/ohtu2017/wiki/miniprojekti-speksi)
+* Vaatimukset sovitaan ja niitä tarkennetaan viikoittaisissa palavereissa
 
 ## Tekniset ja prosessiin liittyvät vaatimukset
 
@@ -91,26 +94,26 @@
 * Ryhmä toteuttaa jatkuvaa integraatiota (Continuous Integration) 
   * <https://travis-ci.org/> 
 
-missä formaatissa product backlog ja sprint backlog pidetään?
+Missä formaatissa product backlog ja sprint backlog pidetään?
 
 * esim. Google Docs -spreadsheetinä, mallia voi ottaa seuraavista:
  * <http://www.mountaingoatsoftware.com/scrum/sprint-backlog>
  * erään ohtuprojektin [backlogit](https://docs.google.com/spreadsheet/ccc?key=0Aul6gm-diqbXdExfcHh0R1RGb18zbUMyblZvR09TUXc&usp=drive_web#gid=1)
 * **Ryhmä lisää linkit backlogeihin, travisiin ja sovelluksen toimivaan versioon (jos sovellus on verkossa) miniprojektin Github-repositorion readmeen**
 
-### definition of done
+### Definition of done
 
 * User storyille on määriteltävä hyväksymäkriteerit, jotka dokumentoidaan [Cucumberin](https://github.com/mluukkai/ohtu2017/blob/master/web/cucumber.md) featureiksi
 * Toteututun koodin testikattavuus tulee olla mielellään 100% (rivikattavuus)
 * Asiakas pääsee näkemään koko ajan koodin ja testien tilanteen CI-palvelimelta
-* koodin ylläpidettävyyden tulee olla mahdollisimman hyvä
+* Koodin ylläpidettävyyden tulee olla mahdollisimman hyvä
   * järkevä nimeäminen
   * järkevä/selkeä ja perusteltu arkkitehtuuri
   * hyvän oliosuunnittelun periaatteita (luennot 7 ja 8) tulee noudattaa
 
 ## Työn arvostelu
 
-* miniprojektista saa maksimissaan 10 kurssipistettä (muut laskarit 10 pistettä ja koe 20 pistettä)
+* Miniprojektista saa maksimissaan 10 kurssipistettä (muut laskarit 10 pistettä ja koe 20 pistettä)
  * sprinteistä 1, 2 on jaossa 2 kurssipistettä, sprintistä 3 ja 4 jaossa 2.5 kurssipistettä
  * ensisijainen arvostelukriteeti on ohjelmaan toteutettujen featureiden laatu, tasainen eteneminen ja prosessin seuraaminen (ks. edellinen luku)
  * ryhmän pisteiden lisäksi jaossa on henkilökohtaiseen suoritukseen perustuva piste, joka voi myös olla negatiivinen (ks tarkemmin [täältä](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#henkilökohtainen-suoriutuminen--1-0-1p-poikkeustapauksissa--2-tai-2p-mahdollinen)), eli passiivinen osallistuminen ryhmään ei tuo automaattisesti samoja pisteitä kuin aktiivisille ryhmäläisille 
