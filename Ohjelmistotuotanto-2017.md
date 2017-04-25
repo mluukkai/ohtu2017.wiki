@@ -5,6 +5,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 **kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
+* Simo Råmanin vierailuluennon [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/simoråman.pdf)
 * [Miniprojektit](https://github.com/mluukkai/ohtu2017/wiki/Miniprojekti) käynnissä
 * Miniprojektien loppudemot ti 2.5. 12-14, ke 3.5. 14-16 ja to 3.5. 14-16, ilmoittautuminen [tänne](https://docs.google.com/document/d/1Or70YbBnLWY2x5z6rCr31__MMwYDjlRqJ2pOGnHS_Xw/edit#heading=h.oy97czxw76sb)
 * ohjausta tehtävien tekoon to 12-14 ja pe 14-16 salissa B221
