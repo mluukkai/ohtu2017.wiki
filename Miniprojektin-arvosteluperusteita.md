@@ -51,6 +51,7 @@ Samat vaatimukset kuin edellisessä sprintissä. Lisäyksenä seuraava
 * projektin readme-tiedostossa on oltava ohjeet sovelluksen käynnistämistä varten
   * jos kyse web-sovelluksesta, riittää sovelluksen osoite
   * jos sovellus suoritetaan komentoriviltä, tulee käynnistysohjeen myös kertoa mistä ohjelman uusimman version _jar_-tiedosto 
+
 Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
 * prosessi (backlogit, työ etenee tasaisesti, release) 1p
 * testaus (yksikkö- ja storytasolla) ja jatkuva integraatio 1p  
@@ -58,9 +59,11 @@ Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
 
 ## Sprintin 4 arvosteluperusteet
 
-### Täysiin pisteisiin (2.5p) vaaditaan:
-
-tbd
+Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
+* prosessin noudattaminen 0.5p ja testaus 1p
+ * samat vaatimukset kuin edellisillä viikoilla
+* koodin sisäinen laatu 1p
+ * koodin sisäisellä laadulla tarkoitetaan luennolla 8 määriteltyjä laatuattribuutteja
 
 ## henkilökohtainen suoriutuminen -1, 0, 1p (poikkeustapauksissa -2 tai 2p mahdollinen)
 
