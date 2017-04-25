@@ -56,7 +56,7 @@
 * huom: saatat joutua asentamaan fonttipaketin texlive-fonts-recommended, debianpohjaisissa linuxeissa (mm ubuntu) komennolla <code>sudo apt-get install texlive-fonts-recommended</code>
 
 
-### viikko 5 (10-12.4 ja 20-11.4)
+### viikko 5 (10-12.4 ja 20-21.4)
 
 * sprintin 2 demo ja sprintin 3 suunnittelu 
   * [aikataulu](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
