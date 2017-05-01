@@ -72,5 +72,18 @@ Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
   * pysynyt aina aikatauluissa
   * ylläpitänyt hyvää henkeä ja pyrkinyt ratkaisemaan konflikteja ja ongelmia
 * henkilökohtaiset pisteet perustuvat vertaisarvioon ja githubcommitien perusteella arvioituihin tuotoksiin
+  * jokainen arvioi jokaisen (myös itsensä) skaalalla 0-5
+  * arviointi tapahtuu [täällä](http://ohtustats2017.herokuapp.com/peer_reviews/new)
+    * jos jonkun ryhmäläisen tiedot puuttuvat arviontilomakkeelta, ota heti yhteyttä ohjaajaasi
 * henkilökohtaisen pisteen edellytys on siis tasaisesti ja luotettavasti koko projektin ajan jatkunut työskentely
   * sankarikoodauksella ei voi kompensoida muuten puutteellista ryhmätyöskentelyä
+
+### Edellisten lisäksi ryhmä laatii projektin kulusta pienen raportin (noin 2 sivua)
+
+*  kerrataan jokaisen sprintin aikana kohdatut ongelmat (prosessiin-, projektityöskentelyyn- ja teknisiin asioihin liittyvät)
+* mikä sujui projektissa hyvin, mitä pitäisi parantaa seuraavaa kertaa varten
+* mitä asioita opitte, mitä asioita olisitte halunneet oppia, mikä tuntui turhalta
+* jos raportti puuttuu: -2p
+* raportti palautetaan lisäämällä raporttiin linkki projektin Githubin Readme:hen
+* raportista tulee ilmetä jokaisen projektiin osallistuneen nimi
+* **raportin deadline 10.5. klo 23.59**
