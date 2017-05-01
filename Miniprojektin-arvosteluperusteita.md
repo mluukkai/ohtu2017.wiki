@@ -65,7 +65,9 @@ Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
 * koodin sisäinen laatu 1p
  * koodin sisäisellä laadulla tarkoitetaan luennolla 8 määriteltyjä laatuattribuutteja
 
-## henkilökohtainen suoriutuminen -1, 0, 1p (poikkeustapauksissa -2 tai 2p mahdollinen)
+## lopputoimenpiteet
+
+### henkilökohtainen suoriutuminen -1, 0, 1p (poikkeustapauksissa -2 tai 2p mahdollinen)
 
 * henkilökohtaisen pisteen saa jos on parhaan kykynsä mukaan edistänyt ryhmän toimintaa
   * tehnyt koko projektin ajan korkealla laadulla ne asiat mihin on lupautunut
