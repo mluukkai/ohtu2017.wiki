@@ -1,6 +1,9 @@
 ## Ajankohtaista
 
-* loppudemot ti 2.5. 12-14 CK112, ke 3.5. 14-16 B120 ja to 3.5. 14-17 Physicum E207
+* loppudemot 
+  * ti 2.5. 12-14 Exactum CK112,
+  * ke 3.5. 14-16 Exactum B120,
+  * to 3.5. 14-17 Physicum E207
 * [sprintin 4 arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#sprintin-4-arvosteluperusteet)
 
 ## Johdanto
