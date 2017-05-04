@@ -5,6 +5,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 **kurssin opetusj채rjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
+* Kev채채n ohjelmitotuotantoprojektien demo pe 5.5. klo 12:15-13:45 B121
 * Miniprojektien [lopputoimenpiteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#lopputoimenpiteet)
 * viikolla 7 pajaa ainoastaan perjantaina 14-16 sali poikkeuksellisesti BK107
 * Simo R책manin vierailuluennon [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/simor책man.pdf)
