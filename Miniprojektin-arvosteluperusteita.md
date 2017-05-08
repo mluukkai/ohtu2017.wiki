@@ -65,6 +65,9 @@ Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
 * koodin sisäinen laatu 1p
  * koodin sisäisellä laadulla tarkoitetaan luennolla 8 määriteltyjä laatuattribuutteja
 
+Ohjaajat arvioivat sprintin ennen pe 5.5. klo 23:59 githubiin pushatun koodin perusteella
+ * mahdollista palautetta annetaan tiimeille myöhemmin ilmoitettavalla tavalla
+
 ## lopputoimenpiteet
 
 ### henkilökohtainen suoriutuminen -1, 0, 1p (poikkeustapauksissa -2 tai 2p mahdollinen)
@@ -76,6 +79,7 @@ Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
 * henkilökohtaiset pisteet perustuvat vertaisarvioon ja githubcommitien perusteella arvioituihin tuotoksiin
   * jokainen arvioi jokaisen (myös itsensä) skaalalla 0-5
   * arviointi tapahtuu [täällä](http://ohtustats2017.herokuapp.com/peer_reviews/new)
+    * **vertaisarvion deadline 10.5. klo 23.59**
     * jos jonkun ryhmäläisen tiedot puuttuvat arviontilomakkeelta, ota heti yhteyttä ohjaajaasi
 * henkilökohtaisen pisteen edellytys on siis tasaisesti ja luotettavasti koko projektin ajan jatkunut työskentely
   * sankarikoodauksella ei voi kompensoida muuten puutteellista ryhmätyöskentelyä
