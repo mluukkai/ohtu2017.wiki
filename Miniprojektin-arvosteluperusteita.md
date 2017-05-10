@@ -41,8 +41,10 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laitt
 * sprintin burndown olemassa 
 * jatkuva integraatio
 * työtä on tehty tasaisesti
-* saadaan tehtyä bibtex, joka toimii latexin kanssa yhteen [projektisivun esimerkillä](https://github.com/mluukkai/ohtu2017/wiki/Miniprojekti#asiakkaan-toive-sprinttiin-2),
-formaatit article, book, inproceedings tuettuina
+* ~~saadaan tehtyä bibtex, joka toimii latexin kanssa yhteen [projektisivun esimerkillä](https://github.com/mluukkai/ohtu2017/wiki/Miniprojekti#asiakkaan-toive-sprinttiin-2),
+formaatit article, book, inproceedings tuettuina~~ _Korvataan seuraavalla:_
+* toteutus
+  * suurin osa sprintin tavoitteeseen sovituista storyistä toteutettu Definition of donen mukaisella tasolla
 * toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti2) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). Jos kyseessä on konsolisovellus, releaseen liitetään projektin ajettava jar-tiedosto
 
 ## Sprintin 3 arvosteluperusteet
