@@ -32,7 +32,8 @@
 * asiakaspalaverin pohjalta ryhmä tekee alustavan product backlogin ja sopii asiakkaan kanssa ensimmäisen sprintin tavoitteesta
 * ryhmä suunnittelee ensimmäisen sprintin ja aloittaa työskentelyn
   * sprintin suunnittelun tuloksena ryhmä tekee sprint backlogin
-* sprintin 1 [arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita)
+  * _[Mitä pitää olla sprint backlogissa? (ohjeita välineen valitsemiseen)]_
+* Muistilista tiimille sprinttiin 1: ks. [arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita)
 * ryhmät varaavat tapaamisen sprinttien 2-4 asiakastapaamisille
   * tapaamisaikojen varaaminen [täältä](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
 
