@@ -95,7 +95,7 @@ Missä formaatissa product backlog ja sprint backlog pidetään?
 
 * esim. Google Docs -spreadsheetinä, mallia voi ottaa seuraavista:
  * <http://www.mountaingoatsoftware.com/scrum/sprint-backlog>
- * erään ohtuprojektin [backlogit](https://docs.google.com/spreadsheet/ccc?key=0Aul6gm-diqbXdExfcHh0R1RGb18zbUMyblZvR09TUXc&usp=drive_web#gid=1)
+ * erään ohtuprojektin [backlogit](https://docs.google.com/spreadsheets/d/13RzIZI2NFFuV0zdRjrrfoC-CrootK8AZNuHS571Wlxo/edit#gid=1)
 * **Ryhmä lisää linkit backlogeihin, travisiin ja sovelluksen toimivaan versioon (jos sovellus on verkossa) miniprojektin Github-repositorion readmeen**
 
 ### Definition of done
