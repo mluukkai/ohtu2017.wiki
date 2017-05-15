@@ -65,3 +65,32 @@ tarkemmin määriteltyjä ja estimoituja, jotta tiimillä on riittävästi infor
 * _Sprint backlog_
   * Saa käsityksen kehittäjätiimin scrumin noudattamisesta ja voi osaa tällöin tarvittaessa opastaa hyviin käytänteisiin
   * Huomaa mahdolliset ongelmat (esim taski "blocked") ja pyrkii poistamaan niitä
+
+
+## Tehtävä 3
+Arvioinut Tuomo Torppa (tuomo.torppa@helsinki.fi)
+
+0.5p Termin selitys oikein
+0.5p Missä käytetään, mitkä ovat hyödyt
+
+**MVP**
+Lean startupissa käytettävä MVP on toimiva tuote, joka sisältää minimaaliset asiakkaan toivomat vaatimukset toiminnallisuudesta. MVP on tarkoitus tuoda mahdollisimman pian tuotantoon ja tämän avulla voidaan hyvin varhaisesta vaiheesta saada asiakkaalta palautetta siitä, tehdäänkö ohjelmistoa oikeaan suuntaan.
+
+**Work in progress limit**
+Maksimi "työn alla" oleva määrä  tehtävistä storeista. WIP limit on määritelty kullekin työvaiheelle erikseen (esim. valittu, kehityksessä, tuotantoonpanossa). WIP on Kanbanista kotoisin ja kuuluu myös Scrumbaniin.
+WIP-limit auttaa ohjlemistotiimiä keskittymään taskien etenemiseen definition of doneen asti backlogissa vajaiden taskien määrän kasvamisen sijaan.
+
+**Velositeetti**
+Story pointien määrä, jonka ohjelmistotiimi pystyy keskimäärin toteuttamaan yhden sprintin aikana.
+Velositeetin tunteminen auttaa ohjelmistotiimiä valitsemaan itselleen sopivan määrän tehtävää sprintin ajaksi.
+
+**Staging-palvelin tai staging-ympäristö**
+Staging-palvelin on ympäristö, joka vastaa varsinaista tuotantoympäristöä mahdollisimman paljon. Sovelluksen hyväksymätestien suorittaminen staging-palvelimella antaa mahdollisimman suuren varmuuden sen toimivuudesta myös varsinaisesta tuotantoympäristöstään (continuous delivery)ja staging-palvelimen suoriuduttua voidaan ohjelmisto parhaimmillaan saada automaattisesti sen läpi suoraan tuotantoon (continuous deployment).
+
+**Stub- ja mock-oliot**
+Tynkäkomponentteja, jotka "imitoivat" oikeita testaukseen käytettyjä olioita. 
+Tynkäolioita käytetään testauksessa riippuvuuksien minimoimiseksi testejä ajettaessa, ja täten testauksen helpottamiseksi.
+
+**Mikropalvelumalli/-arkkitehtuuri**
+Mikropalvelumallin perusideana on sovelluksen koostaminen useista autonomisista palveluista, jotka kommunikoivat keskenään verkon yli. Palvelut täysin itsenäisiä eivätkä toisistaan riippuvaisia, yksi palvelu huolehtii yhdestä asiasta. 
+Sovelluksen laajentaminen voi olla helpomaa. Palvelut voidaan olla toteutettu millä tahansa ohjelmointikielellä. 
