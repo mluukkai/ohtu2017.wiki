@@ -34,7 +34,7 @@ tarkemmin määriteltyjä ja estimoituja, jotta tiimillä on riittävästi infor
 * Sprintissä jäljellä olevaksi arvioitua työmäärää arvioidaan taskeittain ja päivittäin
 * Taskien tila selvästi nähtävissä: _"not-checked out / checked out / done"_ tai _"todo / in-progress / done"_
 * Ainakin työn alla olevista taskeista ilmenee "_assigned to_" eli kuka taskia tekee
-* Sprint backlogille kirjataan jatkuvasti uusia taskeja mikäli niitä ilmenee
+* Sisältää kaikki tehtävät joita kehittäjät sprintin aikana tekevät. Sprint backlogille kirjataan siis jatkuvasti uusia taskeja mikäli niitä ilmenee
 * Sprintin kokonaistilanne (jäljellä olevaksi arviotu työmäärä) selvästi nähtävissä esim burndown kaavion avulla.
 
 ### Miten scrum-tiimin eri rooleissa olevat henkilöt hyödyntävät backlogeja? (1p)
