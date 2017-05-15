@@ -1,6 +1,8 @@
 ## Tehtävä 1
 Arvioinut Juha-Pekka Moilanen (juha-pekka.moilanen@helsinki.fi)
 
+> Huomautus: Tehtävässä oli 4 alikohtaa, joista jokaisesta sai 1p (yht 4p). Alikohdasta täyden 1p saamiseksi sallittin pieniä puutteita ja huonommin mennyttä alikohtaa saattoi kompensoida jonkin toisen osan kattavalla vastauksella. Viimeistä kohtaa arvioitiin armollisesti.
+
 ### Selitä product backlog ja sprint backlog (1p)
 
 **Product backlog**
