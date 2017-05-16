@@ -19,7 +19,7 @@ Arvioinut Juha-Pekka Moilanen (juha-pekka.moilanen@helsinki.fi)
 * _Detailed appropriately_ eli sopivan detaljoitu
   * Backlogin prioriteeteiltaan korkeimpien eli pian toteutettavaksi
 otettavien User Storyjen kannattaa olla suhteellisen pieniä ja sekä
-tarkemmin määriteltyjä ja estimoituja, jotta tiimillä on riittävästi informaatiota niiden toteuttamiseen
+tarkemmin määriteltyjä ja estimoituja, jotta tiimillä on riittävästi informaatiota (esim hyväksymiskriteereillä kuvattuna) niiden toteuttamiseen
 * _Estimated_
   * Kehittäjätiimi arvioi User Storyjen toteuttamiseen ajan esim. suhteellisia kokoja kuvaavilla Story pointeilla
 * _Emergent_
