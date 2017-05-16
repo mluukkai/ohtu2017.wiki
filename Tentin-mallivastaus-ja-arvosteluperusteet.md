@@ -39,10 +39,13 @@ tarkemmin määriteltyjä ja estimoituja, jotta tiimillä on riittävästi infor
 
 ### Miten scrum-tiimin eri rooleissa olevat henkilöt hyödyntävät backlogeja? (1p)
 
+> Huomatutus: Tehtävä oli hieman soveltavampi. Moni erehtyi vastaamaan miten eri henkilöt _käyttävät_ backlogeja eivätkä miten he _hyödyntävät = käyttävät hyödykseen_ niitä. Alla joitain mahdollisia _hyödyntämistapoja_. Täyden pisteen sai noin kolmella erilaisella asialla, jotka vastasivat kysymykseen.
+
 **Product owner:**
 
 * _Product backlog_
   * Selkeä dokumentaatio kehittäjätiimille kerrotuista ohjelmiston vaatimuksista
+  * Estimoidut user storyt helpottavat priorisointia ja projektin scopen säätämistä (esim. jätetäänkin työlääksi arvioitu chat-toiminto pois, sillä se olisi vain "kiva lisä")
   * Kokonaiskuva projektin etenemisestä
 * _Sprint backlog_
   * Yleiskäsitys sprintin ja työn sujumisesta
