@@ -10,9 +10,10 @@ Kurssilta saatavissa yhteensä **7op (5+1+1)**, varaudu käyttämään kurssiin 
 **Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
-* Kevään ohjelmitotuotantoprojektien demo pe 5.5. klo 12:15-13:45 B121
-* Miniprojektien [lopputoimenpiteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#lopputoimenpiteet)
-* viikolla 7 pajaa ainoastaan perjantaina 14-16 sali poikkeuksellisesti BK107
+* [koe](https://github.com/mluukkai/ohtu2017/blob/master/web/koe090517.pdf) arvosteltu, kurssin alustavat tulokset [täällä](https://github.com/mluukkai/ohtu2017/blob/master/web/tulos.pdf)
+  * kokeen tehtävien 1 ja 3 mallivastaukset ja arvosteluperusteet [täällä](https://github.com/mluukkai/ohtu2017/wiki/Tentin-mallivastaus-ja-arvosteluperusteet) 
+  * tehtävien 2 ja 4 mallivastaukset ja arvosteluperusteet ilmestyvät torstaina
+  * jos olet kiinnostunut tehtäviesi arvostelusta, ota suoraan yhteyttä kunkin tehtävän tarkastajaan (ks. arvosteluperusteet)
 * Simo Råmanin vierailuluennon [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/simoråman.pdf)
 * kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto) joka sillataan irc-kanavalle *#ohtu2017* 
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
