@@ -10,8 +10,8 @@ Kurssilta saatavissa yhteensä **7op (5+1+1)**, varaudu käyttämään kurssiin 
 **Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
-* [koe](https://github.com/mluukkai/ohtu2017/blob/master/web/koe090517.pdf) arvosteltu, kurssin alustavat tulokset [täällä](https://github.com/mluukkai/ohtu2017/blob/master/web/tulos.pdf)
-  * kokeen tehtävien 1 ja 3 mallivastaukset ja arvosteluperusteet [täällä](https://github.com/mluukkai/ohtu2017/wiki/Tentin-mallivastaus-ja-arvosteluperusteet) 
+* [koe](https://github.com/mluukkai/ohtu2017/blob/master/web/koe090517.pdf) arvosteltu, [kurssin alustavat tulokset](https://github.com/mluukkai/ohtu2017/blob/master/web/tulos.pdf)
+  * kokeen [tehtävien 1 ja 3 mallivastaukset ja arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Tentin-mallivastaus-ja-arvosteluperusteet) 
   * tehtävien 2 ja 4 mallivastaukset ja arvosteluperusteet ilmestyvät torstaina
   * jos olet kiinnostunut tehtäviesi arvostelusta, ota suoraan yhteyttä kunkin tehtävän tarkastajaan (ks. arvosteluperusteet)
 * Simo Råmanin vierailuluennon [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/simoråman.pdf)
