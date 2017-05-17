@@ -1,3 +1,5 @@
+Jos olet kiinnostunut tehtäviesi arvostelusta, ota suoraan yhteyttä kunkin tehtävän tarkastajaan
+
 ## Tehtävä 1
 Arvioinut Juha-Pekka Moilanen (juha-pekka.moilanen@helsinki.fi). Vastauspaperiaan voi katsoa 29.5. laitoksella mikäli halukkaita ilmoittautuu. Vaihtoehtoisesti muutamia yksittäisiä voin skannata ja lähettää nähtäväksi.
 
