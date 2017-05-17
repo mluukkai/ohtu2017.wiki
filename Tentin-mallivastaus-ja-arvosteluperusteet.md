@@ -69,6 +69,8 @@ tarkemmin määriteltyjä ja estimoituja, jotta tiimillä on riittävästi infor
   * Saa käsityksen kehittäjätiimin scrumin noudattamisesta ja voi osaa tällöin tarvittaessa opastaa hyviin käytänteisiin
   * Huomaa mahdolliset ongelmat (esim taski "blocked") ja pyrkii poistamaan niitä
 
+## Tehtävä 2
+Arvioinut Juho Lamminmäki (juho.lamminmaki@helsinki.fi)
 
 ## Tehtävä 3
 Arvioinut Tuomo Torppa (tuomo.torppa@helsinki.fi)
@@ -97,3 +99,6 @@ Tynkäolioita käytetään testauksessa riippuvuuksien minimoimiseksi testejä a
 **Mikropalvelumalli/-arkkitehtuuri**
 Mikropalvelumallin perusideana on sovelluksen koostaminen useista autonomisista palveluista, jotka kommunikoivat keskenään verkon yli. Palvelut täysin itsenäisiä eivätkä toisistaan riippuvaisia, yksi palvelu huolehtii yhdestä asiasta. 
 Sovelluksen laajentaminen voi olla helpomaa. Palvelut voidaan olla toteutettu millä tahansa ohjelmointikielellä. 
+
+## Tehtävä 4
+Arvioinut Matti Luukkainen (mluukkai@cs.helsinki.fi)
