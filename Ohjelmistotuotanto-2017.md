@@ -1,8 +1,13 @@
-Kurssilla käsitellään ohjelmistotuotantoprojektien hallinnan, työvaiheiden ja työvälineiden perusteita. Erityinen painotus ketterissä ohjelmistotutantomenetelmissä.
+Kurssilla käsitellään ohjelmistotuotantoprojektien hallinnan, työvaiheiden ja työvälineiden perusteita. Erityinen painotus ketterissä ohjelmistotuotantomenetelmissä.
 
-Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtävät ja ns. miniprojektin
+Kurssi sisältää:
+* luentoja 4 tuntia viikossa
+* viikottaiset harjoitustehtävät (keskimäärin 5-6h/vk)
+* miniprojektin (4h/vk, neljä viimeistä viikkoa kurssista)
 
-**kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true)
+Kurssilta saatavissa yhteensä **7op (5+1+1)**, varaudu käyttämään kurssiin aikaa mikäli haluat tehdä kaikki harjoitustehtävät!
+
+**Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
 * Kevään ohjelmitotuotantoprojektien demo pe 5.5. klo 12:15-13:45 B121
