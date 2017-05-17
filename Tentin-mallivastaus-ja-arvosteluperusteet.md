@@ -1,6 +1,5 @@
 ## Tehtävä 1
-Arvioinut Juha-Pekka Moilanen (juha-pekka.moilanen@helsinki.fi)
-1 tehtävän vastauspaperiaan voi katsoa 30.5. laitoksella mikäli halukkaita ilmoittautuu.
+Arvioinut Juha-Pekka Moilanen (juha-pekka.moilanen@helsinki.fi). Vastauspaperiaan voi katsoa 30.5. laitoksella mikäli halukkaita ilmoittautuu.
 
 > Huomautus: Tehtävässä oli 4 alikohtaa, joista jokaisesta sai 1p (yht 4p). Alikohdasta täyden 1p saamiseksi sallittin pieniä puutteita ja huonommin mennyttä alikohtaa saattoi kompensoida jonkin toisen osan kattavalla vastauksella. Viimeistä kohtaa arvioitiin armollisesti.
 
