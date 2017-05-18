@@ -167,3 +167,302 @@ Sovelluksen laajentaminen voi olla helpomaa. Palvelut voidaan olla toteutettu mi
 
 ## Tehtävä 4
 Arvioinut Matti Luukkainen (mluukkai@cs.helsinki.fi)
+
+_Tämä vielä kesken._ Täydentyy perjantaina.
+
+a) ...
+
+b)
+
+Toisteisuus
+- Company 
+  - työntekijän etsintä 
+  - tietyillä ehdoilla työntekijöitä hakevat metodit 
+
+Liikaa vastuita
+- Company
+  - tiedosto/tietokantaoperaatiot
+- Employee
+  - palkkaus
+  - muotoilu 
+
+Primitive obsession
+- hourWorker
+- source
+
+Huono koheesio
+- salary-muuttujalla 2 roolia
+
+c)
+
+Eräs tapa muotoilla koodi paremmin:
+
+```java
+public interface EmployeeDao {
+    List<Employee> readEmployees(); 
+    void saveEmplyee(Employee e);
+}
+
+public class FileEmployeeDao implements EmployeeDao {
+  // ...
+}
+
+public class DatabaseEmployeeDao implements EmployeeDao {
+  // ...
+}
+```
+
+```java
+public class Company {
+    private List<Employee> employees;
+    private EmployeeDao dao;
+
+    public Company(EmployeeDao dao) {
+        this.dao = dao;
+        employees = dao.readEmployees();
+    }
+    
+    public List<Employee> hourWorkes(){
+        return employeesWith(e->e.isHourWorker() );
+    }
+ 
+    public List<Employee> withMonthSalaryAtLeast(int amount){
+        return employeesWith(e->!e.isHourWorker() && e.getSalary()>=amount );
+    }    
+    
+    public List<Employee> ageLessThan(int limit){
+        return employeesWith(e->e.getAge() < limit );
+    }     
+    
+    // also many more simillar finder methods...
+    
+    public void setNewSalary(String name, int salary){
+        Employee employee = findEmployee(name);
+        if ( employee==null ) {
+            throw new IllegalStateException(name+" was not found");
+        }
+        
+        employee.setSalary(salary);
+        
+    }
+    
+    public void newEmployee(Employee e){
+        if ( findEmployee(e.getName())!=null ) {
+            throw new IllegalStateException(e.getName()+" was already added");
+        }
+                      
+        employees.add(e);
+        dao.saveEmplyee(e);
+    }
+ 
+    private List<Employee> employeesWith(Predicate<Employee> matcher) {
+        return employees.stream().filter(matcher).collect(Collectors.toList());
+    }
+    
+    private Employee findEmployee(String name){
+        for (Employee employee : employees) {
+            if ( employee.getName().equals(name)) {
+                return employee;
+            }
+        }
+        return null;
+    }
+}
+```
+
+```java
+public class Employee {
+    enum Sex {
+        female, male, other
+    }
+    
+    private String name;
+    private int age;
+    private Sex sex;
+    private Payment payment;
+
+    public Employee(String name, int age, Sex sex, Payment payment) {
+        this.name = name;
+        this.age = age;
+        this.sex = sex;
+        this.payment = payment;
+    }
+    
+    public int salaryToPay(){
+        return payment.salaryToPay();
+    }
+       
+    public void addHours(int hours ) {
+        payment.addHours(hours);
+    }
+    
+    public int getAge() {
+        return age;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public Sex getSex() {
+        return sex;
+    }
+
+    public boolean isHourWorker() {
+        return payment.isHourWorker();
+    }
+
+    public int getSalary() {
+        return payment.salaryToPay();
+    }
+
+    public void setSalary(int salary) {
+        payment.setSalary(salary);
+    }    
+
+    public Payment getPayment() {
+        return payment;
+    }
+   
+}
+```
+
+```java
+public interface Payment {
+    int salaryToPay();
+    void addHours(int units);
+    public void setSalary(int salary);
+    public boolean isHourWorker();
+}
+
+public class HourPayment implements Payment {
+    private int perHour;
+    private int hours;
+
+    public HourPayment(int perHour) {
+        this.perHour = perHour;
+    }
+    
+    @Override
+    public int salaryToPay() {
+        return perHour*hours;
+    }
+
+    @Override
+    public void addHours(int units) {
+        hours += units;
+    }
+
+    @Override
+    public String toString() {
+        return perHour+"/hour"; 
+    }
+
+    @Override
+    public void setSalary(int salary) {
+        perHour = salary;
+    }
+
+    @Override
+    public boolean isHourWorker() {
+        return true;
+    }
+}
+
+public class MonthlyPayment implements Payment {
+    private int salary;
+
+    public MonthlyPayment(int salary) {
+        this.salary = salary;
+    }
+     
+    @Override
+    public int salaryToPay() {
+        return salary;
+    }
+
+    @Override
+    public void addHours(int units) {
+        throw new IllegalStateException("...");
+    }
+
+    @Override
+    public String toString() {
+        return salary+"/month";
+    }
+
+    @Override
+    public void setSalary(int salary) {
+        this.salary = salary;
+    }
+
+    @Override
+    public boolean isHourWorker() {
+        return false;
+    }
+}
+```
+
+
+```java
+public class Formater {
+    private Map<String, Format> formats;
+
+    public Formater() {
+        formats = new HashMap<>();
+        formats.put("json", new JsonFormat());
+        formats.put("csv", new CsvFormat());
+    }
+    
+    List<String> formatAs(String format, List<Employee> employees) {
+        if ( !formats.containsKey(format)) {
+            throw new IllegalStateException("unknown format "+format);
+        }
+        
+        return employees.stream().map(e->formats.get(format).format(e)).collect(Collectors.toList());
+    }
+}
+```
+
+```java
+public interface Format {
+    String format(Employee e);
+}
+
+public class JsonFormat implements Format {
+    @Override
+    public String format(Employee e) {
+        return "{ name:"+e.getName()+", age:"+e.getAge()+", sex: "+e.getSex()+", payment:"+e.getPayment()+" }";
+    }
+}
+
+public class CsvFormat implements Format{
+    @Override
+    public String format(Employee e) {
+        return e.getName()+","+e.getAge()+","+e.getSex()+","+e.getPayment();
+    }
+}
+```
+
+```java
+public class Main {
+
+    public static void main(String[] args) {
+        EmployeeDao dao = null;
+        Company ibm = new Company(dao);
+  
+        Formater formater = new Formater();
+        
+        // print hour workers in csv-format
+        for (String hourWorkerCsv : formater.formatAs("csv", ibm.hourWorkes())) {
+            System.out.println(hourWorkerCsv);
+        }
+        
+        // print emplyees with age less than 50 in json-format
+        for (String youngEmployeeJson : formater.formatAs("json", ibm.ageLessThan(50))) {
+            System.out.println(youngEmployeeJson);
+        }        
+    }
+    
+}
+```
