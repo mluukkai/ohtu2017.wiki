@@ -12,7 +12,7 @@ Kurssilta saatavissa yhteensä **7op (5+1+1)**, varaudu käyttämään kurssiin 
 ## Ajankohtaista
 * [koe](https://github.com/mluukkai/ohtu2017/blob/master/web/koe090517.pdf) arvosteltu, [kurssin alustavat tulokset](https://github.com/mluukkai/ohtu2017/blob/master/web/tulos.pdf)
   * kokeen [tehtävien 1, 2 ja 3 mallivastaukset ja arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Tentin-mallivastaus-ja-arvosteluperusteet) 
-  * tehtävän 4 mallivastaukset ja arvosteluperusteet ilmestyvät lauantaina
+  * tehtävän 4 mallivastaukset ja arvosteluperusteet ilmestyvät sunnuntaina
   * jos olet kiinnostunut tehtäviesi arvostelusta, ota suoraan yhteyttä kunkin tehtävän tarkastajaan (ks. arvosteluperusteet)
 * Simo Råmanin vierailuluennon [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/simoråman.pdf)
 * kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto) joka sillataan irc-kanavalle *#ohtu2017* 
