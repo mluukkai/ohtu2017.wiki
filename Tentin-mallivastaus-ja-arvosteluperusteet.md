@@ -170,32 +170,31 @@ Arvioinut Matti Luukkainen (mluukkai@cs.helsinki.fi)
 
 _Tämä vielä kesken._ Täydentyy perjantaina.
 
-a) ...
+**a)**
 
-b)
+Ohjelman ulkoisella laadulla tarkoitetaan ohjelman soveltuvuutta sen aiottuun käyttötarkoitukseen eli asiakkaan kokemaa laatua.
 
-Toisteisuus
-- Company 
-  - työntekijän etsintä 
-  - tietyillä ehdoilla työntekijöitä hakevat metodit 
+Sisäisellä laadulla tarkoitetaan koodin ylläpidettävyyttä ja jatkokehitettävyyttä.
 
-Liikaa vastuita
-- Company
-  - tiedosto/tietokantaoperaatiot
-- Employee
-  - palkkaus
-  - muotoilu 
+**b)**
 
-Primitive obsession
-- hourWorker
-- source
+Koodissa on toisteisuutta, erityisesti luokassa <code>Company</code>
+* työntekijän etsintä tapahtuu nyt kahdessa eri metodissa
+* tietyillä ehdoilla työntekijöitä hakevat metodit ovat ehtoa lukuunottamatta samat
 
-Huono koheesio
-- salary-muuttujalla 2 roolia
+Luokilla on liikaa vastuita
+* Luokka <code>Company</code> hoitaa työntekijäinformaation hallinnoin lisäksi  tiedosto/tietokantaoperaatioita
+* Luokka <code>Employee</code> pitää sisällään henkilön tiedot mutta hoitaa myös palkkaukseen ja tulostuksen muotoiluun liittyviä vastuita
 
-c)
+Koodia vaivaa [Primitive obsession](https://sourcemaking.com/refactoring/smells/primitive-obsession), eli valmiita tietotyyppejä käytetään sellaisiinkin asioihin, jotka olisi parempi hoitaa oman luokan avulla. Tälläisiä ovat esim. työntekijätietojen lähdettä kuvaava _source_, työntekijän palkkausperustetta kuvaava _hourWorker_ ja sukupuolta kuvaava _sex_. Myöskään palkan kuvaamiseen _int_-muuttuja ei ole hyvä ratkaisu (pyöristysvirheriskin takia sen korvaaminen _double_:lla olisi askel huonompaan suuntaan).
 
-Eräs tapa muotoilla koodi paremmin:
+Kahteen pisteeseen riitti toistesuusongelmien ja liikojen vastuiden mainitseminen.
+
+**c)**
+
+Seuraavassa eräs tapa muotoilla koodi paremmin.
+
+Eriytetään työntekijöiden tiedosto/tietokantaoperaatiot omaan rajapinnan takana olevaan luokkaan: 
 
 ```java
 public interface EmployeeDao {
@@ -211,6 +210,8 @@ public class DatabaseEmployeeDao implements EmployeeDao {
   // ...
 }
 ```
+
+Sopiva Data access object injektoidaan luokalle Company konstruktorissa. Companyn työntekijälistoja palauttavat metodit on korvattu geneerisellä metodilla, joka saa parametrikseen etsintästrategian. Yksittäisen työntekijän etsiminen on eriytetty omaksi metodiksi:
 
 ```java
 public class Company {
@@ -270,6 +271,8 @@ public class Company {
 }
 ```
 
+Työntekijän palkkausperuste on eriytetty omaksi palkkausstrategiaa kuvaavaksi olioksi. Sukupuoli esitetään merkkijonon sijaan _enum_:ina:
+
 ```java
 public class Employee {
     enum Sex {
@@ -326,6 +329,8 @@ public class Employee {
    
 }
 ```
+
+Palkkausstrategiat määrittelevä rajapinta
 
 ```java
 public interface Payment {
@@ -403,6 +408,7 @@ public class MonthlyPayment implements Payment {
 }
 ```
 
+Tulostusasun muotoilu on eriytetty omaksi luokakseen:
 
 ```java
 public class Formater {
@@ -424,6 +430,8 @@ public class Formater {
 }
 ```
 
+Luokka hyödyntää rajapinnan takana olevia eri formaattien muotoilusta vastaavia luokkia:
+
 ```java
 public interface Format {
     String format(Employee e);
@@ -443,6 +451,8 @@ public class CsvFormat implements Format{
     }
 }
 ```
+
+Refaktoroitua ratkaisua hyödyntävä rajapinta:
 
 ```java
 public class Main {
@@ -466,3 +476,12 @@ public class Main {
     
 }
 ```
+
+Oleellisimmat refaktoroinitarpeet ja niiden pisteytys olivat:
+* tiedosto/tietokantaoperaatioiden eriytys ja injektointi 
+* etsintämetodien koodin järkevöittäminen
+* yksittäisen työntekijän etsimisen eriyttäminen 
+* palkkauksen esittäminen
+* työntekijän formatointi 
+
+Täysiin pisteisiin riitti järkevä ratkaisu neljään listan ongelmaan.
