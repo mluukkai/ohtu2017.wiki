@@ -13,6 +13,7 @@ Kurssilta saatavissa yhteensä **7op (5+1+1)**, varaudu käyttämään kurssiin 
 * [koe](https://github.com/mluukkai/ohtu2017/blob/master/web/koe090517.pdf) arvosteltu, [kurssin alustavat tulokset](https://github.com/mluukkai/ohtu2017/blob/master/web/tulos.pdf)
   * kokeen [mallivastaukset ja arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Tentin-mallivastaus-ja-arvosteluperusteet) 
   * jos olet kiinnostunut tehtäviesi arvostelusta, ota suoraan yhteyttä kunkin tehtävän tarkastajaan (ks. arvosteluperusteet)
+  * lisäopintopisteen raja 41 eiversionhallintatehtävää 
 * Simo Råmanin vierailuluennon [kalvot](https://github.com/mluukkai/ohtu2017/blob/master/kalvot/simoråman.pdf)
 * kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto) joka sillataan irc-kanavalle *#ohtu2017* 
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
