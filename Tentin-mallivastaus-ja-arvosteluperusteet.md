@@ -168,13 +168,11 @@ Sovelluksen laajentaminen voi olla helpomaa. Palvelut voidaan olla toteutettu mi
 ## Tehtävä 4
 Arvioinut Matti Luukkainen (mluukkai@cs.helsinki.fi)
 
-_Tämä vielä kesken._ Täydentyy perjantaina.
-
 **a)**
 
-Ohjelman ulkoisella laadulla tarkoitetaan ohjelman soveltuvuutta sen aiottuun käyttötarkoitukseen eli asiakkaan kokemaa laatua.
+Ohjelman ulkoisella laadulla tarkoitetaan ohjelman soveltuvuutta sen aiottuun käyttötarkoitukseen eli asiakkaan kokemaa laatua (0.5p).
 
-Sisäisellä laadulla tarkoitetaan koodin ylläpidettävyyttä ja jatkokehitettävyyttä.
+Ohjelman sisäisellä laadulla tarkoitetaan koodin ylläpidettävyyttä ja jatkokehitettävyyttä (0.5p).
 
 **b)**
 
