@@ -1,3 +1,5 @@
+# Tämä on kevään kurssin sivu, syksyn kurssi [täällä](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Ohjelmistotuotanto-syksy-2017) 
+
 Kurssilla käsitellään ohjelmistotuotantoprojektien hallinnan, työvaiheiden ja työvälineiden perusteita. Erityinen painotus ketterissä ohjelmistotuotantomenetelmissä.
 
 Kurssi sisältää:
