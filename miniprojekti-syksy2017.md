@@ -129,8 +129,11 @@
   * Jokaiselle opiskelijalle määritellään kerroin (väliltä 0-2), jonka arvolla kertomalla ryhmäpisteet muutetaan henkilökohtaisiksi, miniprojektista saataviksi kurssipisteiksi
   * kertoin muodostuu seuraavien seikkojen perusteella
     * anonyymi vertaispalaute
+    * osallistuminen asiakastapaamisiin
     * ryhmän github-repositoriossa näkyvät commitit
+    * työn tasainen edistäminen
     * loppuraportti
+  * kertoimeen  1 riittää normaali, aktiivinen työskentely
 
 Täysiin pisteisiin kunkin viikon sprintissä vaaditaan kaikkien [Tekniset ja prosessiin liittyvät vaatimukset](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Miniprojekti#tekniset-ja-prosessiin-liittyvät-vaatimukset)-kohdassa mainittujen asioiden noudattamista
 
