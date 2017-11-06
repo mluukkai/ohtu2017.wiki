@@ -121,6 +121,10 @@
   * järkevä/selkeä ja perusteltu arkkitehtuuri
   * hyvän oliosuunnittelun periaatteita (luennot 7 ja 8) tulee noudattaa
 
+## Teknologisia vihjeitä
+
+* varoitus springistä, linkki esimerkkirepositorioon, missa spring boot + cucumber + selenium
+
 ## Työn arvostelu
 
 * Miniprojektista saa maksimissaan 10 kurssipistettä (muut laskarit 10 pistettä ja koe 20 pistettä)
