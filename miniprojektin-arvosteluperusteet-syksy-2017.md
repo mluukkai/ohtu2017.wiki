@@ -13,8 +13,6 @@
 
 On suositeltavaa, että jokainen tekee (omalta koneeltaan) heti alussa yhden testicommitin ja tarkastaa, että Git on konfiguroitu oikein.
 
-
-
 ## Ensimmäisen sprintin arvosteluperusteet:
 
 Projekti tulee olla rekisteröity osoitteeseen 
@@ -43,5 +41,6 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laitt
   * kaikki ei saa olla yhtenä päivänä tehty
 * toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti1) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). Jos kyseessä ei ole websovellus, releaseen liitetään projektin ajettava jar-tiedosto
 * github readme:
-  * readmesta löytyy linkki backlogeihi
+  * readmesta löytyy linkki backlogeihin
   * definition of done kirjattu eksplisiittisesti 
+  * linkki travisiin ja sovellukseen jos kyse web-sovelluksesta
