@@ -1,6 +1,6 @@
 ## Henkilökohtaiset pisteet
 
-* Jokaiselle opiskelijalle määritellään kerroin (väliltä 0-2), jonka arvolla kertomalla ryhmäpisteet muutetaan henkilökohtaisiksi, miniprojektista saataviksi kurssipisteiksi
+* Jokaiselle opiskelijalle määritellään sprinttikohtainen kerroin (väliltä 0-2), jonka arvolla kertomalla jokaisen sprintin ryhmäpisteet muutetaan henkilökohtaisiksi, miniprojektista saataviksi kurssipisteiksi
 * kertoin muodostuu seuraavien seikkojen perusteella
   * anonyymi vertaispalaute
   * osallistuminen asiakastapaamisiin
