@@ -2,7 +2,9 @@
 
 Asiakkaanne on innokas tietojenkäsittelytieteen ammattikirjallisuuden lukija. Hän mm. lukee blogipostauksia ja kirjoja sekä kuuntelee podcasteja. Hänen selaimensa bookmark-kansio alkaa olla jo aika täynnä sekalaisia linkkejä ja olisi aikaa laittaa lukuvinkit järjestykseen. Asiakas haluaisi lukuvinkeilleen sovelluksen, jossa erilaiset linkit ja muut muistiinpanot pysyisivät järjestyksessä. 
 
-Lukuvinkeistä pitäisi pystyä tallentaan otsikon ja kirjoittajan lisäksi esimerkiksi erilaisia tageja ja url. Lisäksi lukuvinkkiin pitää pystyä lisäämään jokin lyhyt kuvaus sekä mahdollisesti enemmän kommentteja tai muistiinpanoja. Vinkkejä pitäisi pystyä selaamaan erilaisten hakutekijöiden avulla. Merkitsemällä vinkkeihin myös aiheeseen liittyviä kursseja saisi vinkit jaoteltua kätevästi erilaisiin kategorioihin. Olisi kätevää, jos lukuvinkit voisi jaotella myös luettuihin ja lukemista odottaviin. Parasta olisi, jos vinkkejä voisi tallentaa jonkin web-käyttöliittymän avulla, mutta myös paikallinen sovellus toimisi.
+Lukuvinkeistä pitäisi pystyä tallentaan otsikon ja kirjoittajan lisäksi esimerkiksi erilaisia tageja ja url. Lisäksi lukuvinkkiin pitää pystyä lisäämään jokin lyhyt kuvaus sekä mahdollisesti enemmän kommentteja tai muistiinpanoja. Vinkkejä pitäisi pystyä selaamaan erilaisten hakutekijöiden avulla. Merkitsemällä vinkkeihin myös aiheeseen liittyviä kursseja saisi vinkit jaoteltua kätevästi erilaisiin kategorioihin. Olisi kätevää, jos lukuvinkit voisi jaotella myös luettuihin ja lukemista odottaviin. Lukuvinkin yhteyteen kannattaa myös tallettaa tieto siitä onko vinkki jo luettu ja ehkä tieto lukemisen ajankohdasta.
+
+Parasta olisi, jos vinkkejä voisi tallentaa jonkin web-käyttöliittymän avulla, mutta myös paikallinen sovellus toimisi.
 
 Esimerkkejä tallennettavista lukuvinkeistä:
 
