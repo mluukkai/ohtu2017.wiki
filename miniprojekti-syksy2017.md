@@ -1,6 +1,11 @@
 ## Ajankohtaista
 
-* [lopputoimenpiteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#lopputoimenpiteet)
+* Miniprojektien aloitustilaisuudet ovat 
+  * ma 13.11. 12.30-14 CK112 
+  * ti 14.11. 12-14 CK112 
+  * to 16.11. 16-18 CK112 
+
+* _Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen.
 
 ## Johdanto
 
@@ -8,19 +13,27 @@
 * **kurssin läpipääsy edellyttää hyväksyttyä osallistumista miniprojektiin**
   * miniprojektiin osallistuminen ei ole välttämätöntä jos täytät työkokemuksen perusteella tapahtuvan Ohjelmistotuotantoprojektin hyväksiluvun edellyttävät kriteerit ks. kohta "Laaja suoritus" [sivulta](http://www.cs.helsinki.fi/opiskelu/tietotekniikka-alan-ty-kokemus-opintosuorituksena) 
   * jos "hyväksiluet" miniprojektin työkokemuksella, kerro asiasta välittömästi emailitse
-* Projekti tehdään noin 4-5 hengen ryhmissä
+* Projekti tehdään noin 4-6 hengen ryhmissä
 * Projektissa ohjelmoidaan jonkin verran, pääpaino ei kuitenkaan ole ohjelmoinnissa vaan "prosessin" (tästä lisää myöhemmin) noudattamisessa
-* **jokaisen ryhmän jäsenen on tarkoitus tehdä kunkin sprintin aikana töitä noin 4 tuntia projektin eteen**
+* **jokaisen ryhmän jäsenen on tarkoitus tehdä kunkin sprintin aikana töitä noin 6 tuntia projektin eteen**
 * ryhmä tekee kussakin sprintissä sen minkä se sprinttiin varatussa ajassa pystyy tekemään, ei enempää eikä vähempää
 
 ## Ryhmän muodostaminen
 
-* Ryhmä muodostetaan "spontaanisti", ma 27.3. ja ti 28.3. luennolla tai tulemalla paikalle ke 16.00 saliin C220, to klo 10.00 saliin C220 tai perjantaina klo 11.00 saliin C220
-* Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä [tänne](http://ohtustats2017.herokuapp.com/miniprojects)
-* ryhmä varaa ajan ensimmäiselle asiakastapaamiselle [täältä](https://docs.google.com/document/d/1moN0xhzb2Q_Q9miRqJUAc3P70feeppvca9UvJZrl-JU/edit?usp=sharing)
-* asiakastapaamisia pidetään keskiviikkona, torstaina ja perjantaina
-* **HUOM** ensimmäisen viikon asiakastapaamiset alkavat tasalta, (ei siis normaaliin tapaan 15 yli) ja **tilaisuuksiin ei voi tulla myöhässä**
-* kun tulet asiakastapaamiseen, sinun tulee tuntea viikolla 2 käsitellyt termit **User story, Product backlog ja Sprint backlog** 
+* Ryhmä muodostetaan "spontaanisti" tai tulemalla paikalle miniprojektien aloitustilaisuuteen
+  * ma 13.11. 12.30-14 CK112 
+  * ti 14.11. 12-14 CK112 
+  * to 16.11. 16-18 CK112 
+* Jokaisen _tulee osallistua yhteen tilasuuteen_. Paikalla on oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen.
+
+* Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä osoitteeseen
+* kun tulet asiakastapaamiseen, sinun tulee tuntea viikolla 2 käsitellyt termit 
+  * scrum
+  * sprintti
+  * user story
+  * product backlog
+  * sprint backlog
+  * hyväksymäkriteeri
 
 ## Työn eteneminen
 
