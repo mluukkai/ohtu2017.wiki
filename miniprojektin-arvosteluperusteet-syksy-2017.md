@@ -29,17 +29,19 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laitt
   * sprintiin valitut user storyt jaettu teknisen tason taskeiksi
   * päivittäinen jäjellä oleva työmäärä arvioitu taskeittain
   * burndown-käyrä olemassa
+  * jokaiseen taskiin on merkitty sen tekijä(t)
 * sprintiin 1 valittujen storyjen hyväksymisehdot kirjattu
 * testaus
-  * kaikki toteutettu koodi melko kattavasti testattua
-  * yksikkötestit
+  * toteutettua koodia on yksikkötestattu kohtuullisella tasolla
   * ainakin jossain storyssä hyväksymäehtojen testausta (cucumber)	
 * jatkuva integraatio
   * koodi githubissa
   * travis suorttaa ainakin yksikkötestit
-* definition of done kirjattu eksplisiittisesti
 * toteutus
-  * suurin osa sprintin tavoitteeseen sovituista storyistä toteutettu Definition of donen mukaisella tasolla
+  * ainakin _yksi_ sprintin tavoitteeseen sovituista storyistä toteutettu Definition of donen mukaisella tasolla
 * työtä tehty tasaisesti
   * kaikki ei saa olla yhtenä päivänä tehty
 * toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti1) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). Jos kyseessä ei ole websovellus, releaseen liitetään projektin ajettava jar-tiedosto
+* github readme:
+  * readmesta löytyy linkki backlogeihi
+  * definition of done kirjattu eksplisiittisesti 
