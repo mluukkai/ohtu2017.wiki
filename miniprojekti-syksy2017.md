@@ -27,66 +27,52 @@
 * Jokaisen _tulee osallistua yhteen tilasuuteen_. Paikalla on oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen.
 
 * Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä osoitteeseen
-* kun tulet asiakastapaamiseen, sinun tulee tuntea viikolla 2 käsitellyt termit 
+* kun tulet asiakastapaamiseen, sinun tulee tuntea viikkojen 1-2 luennoilla käsitellyt termit 
   * scrum
   * sprintti
   * user story
   * product backlog
   * sprint backlog
   * hyväksymäkriteeri
+  * definition of done
 
 ## Työn eteneminen
 
-### viikko 3 (27-31.3)
+### viikko 3 (13-19.11.)
 
-* ryhmä muodostuu/muodostetaan
-* ryhmät tapaavat asiakkaan (ke-pe)
-  * tapaamisaikojen varaaminen [täällä](https://docs.google.com/document/d/1moN0xhzb2Q_Q9miRqJUAc3P70feeppvca9UvJZrl-JU/edit?usp=sharing)
+* ryhmä muodostuvat/muodostetaan
+* ryhmät tapaavat asiakkaan (ma, ti tai to)
 * asiakaspalaverin pohjalta ryhmä tekee alustavan product backlogin ja sopii asiakkaan kanssa ensimmäisen sprintin tavoitteesta
 * ryhmä suunnittelee ensimmäisen sprintin ja aloittaa työskentelyn
   * sprintin suunnittelun tuloksena ryhmä tekee sprint backlogin
   * _[Mitä pitää olla sprint backlogissa? (ohjeita välineen valitsemiseen)]_
 * Muistilista tiimille sprinttiin 1: ks. [arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita)
 * ryhmät varaavat tapaamisen sprinttien 2-4 asiakastapaamisille
-  * tapaamisaikojen varaaminen [täältä](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
+  * tapaamisaikojen varaaminen [täältä](https://docs.google.com/document/d/1AZ95kE5PL5HmH3YYUgcY1SXuhrDzOfwzwwd1EdMGH7A/edit?usp=sharin)
 
-### viikko 4 (3-7.4)
+### viikko 4 (20-26.11.)
 
 * Sprintin 1 demo ja sprintin 2 suunnittelu 
-* [Asiakastapaamisten aikataulu](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
+* [Asiakastapaamisten aikataulu]()
 
-#### Asiakkaan toive sprinttiin 2
-
-* Toisen sprintin jälkeen tulee ohjelman kyetä tuottamaan bibtex-tiedosto, joka toimii yhteen osoitteessa
-       [https://github.com/mluukkai/ohtu2013/blob/master/ohtu-bibtex.zip?raw=true](https://github.com/mluukkai/ohtu2013/blob/master/ohtu-bibtex.zip?raw=true) olevan latex-dokumentin kanssa
-* dokumentti "käännetään" suorittamalla komennot <code>pdflatex paper; bibtex paper; pdflatex paper; pdflatex paper</code>
-* tämän jälkeen tiedostossa __paper.pdf__ tulisi kaikkien lähdeviitteiden toimia, eli tiedostosta ei saa löytyä yhtään [?]:tä
-* viitteiden merkkijonotunnisteiden (eli bibtex-itemin ylimmän rivin merkkijonon, mihin artikkelin tekstissä viitataan \cite:llä) ei tarvitse olla samat kuin artikkelissa käyteytyt, niiden tulee mielellään olla käyttelijän vapaasti määrittelemät tai oletusarvoisesti muodostetut
-* luodun bibtex-tiedoston nimen tulee olla valittavissa (esimerkkiprojektissa nimen tulee olla __sigproc.bib__, aina ei kuitenkaan ole näin)
-* huom: saatat joutua asentamaan fonttipaketin texlive-fonts-recommended, debianpohjaisissa linuxeissa (mm ubuntu) komennolla <code>sudo apt-get install texlive-fonts-recommended</code>
-
-
-### viikko 5 (10-12.4 ja 20-21.4)
+### viikko 5 (27.11-3.12.)
 
 * Sprintin 2 demo ja sprintin 3 suunnittelu 
-* [Asiakastapaamisten aikataulu](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
-* **HUOM** keskiviikon ryhmillä 12.4. ja muilla vasta pääsiäisen jälkeen
+* [Asiakastapaamisten aikataulu](https://docs.google.com/document/d/1AZ95kE5PL5HmH3YYUgcY1SXuhrDzOfwzwwd1EdMGH7A/edit?usp=sharing)
 
-### viikko 6 (24-28.4)
+### viikko 6 (4.12.-.10.12.)
 
 * Sprintin 3 demo ja sprintin 4 suunnittelu 
-* [Asiakastapaamisten aikataulu](https://docs.google.com/document/d/10OBkQPfbKfltSGlgBEsHRBXzvATnAlcKHHG5KtTtghs/edit?usp=sharing)
-* [Sprintin 3 arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#sprintin-3-arvosteluperusteet)
+* [Asiakastapaamisten aikataulu](https://docs.google.com/document/d/1AZ95kE5PL5HmH3YYUgcY1SXuhrDzOfwzwwd1EdMGH7A/edit?usp=sharin)
 
-### viikko 7 (2-5.5)
+### viikko 7 (11.-17.12.)
 
 * Sprint 4 demot (=loppudemot)
-* Loppudemojen aikataulu ti 2.5. 12-14, ke 3.5. 14-16 ja to 3.5. 14-16, **ilmoittautuminen** [tänne](https://docs.google.com/document/d/1Or70YbBnLWY2x5z6rCr31__MMwYDjlRqJ2pOGnHS_Xw/edit#heading=h.oy97czxw76sb)
-* [Sprintin 4 arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#sprintin-4-arvosteluperusteet)
+  * jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen
 
 ## Toteutettava ohjelmisto
 
-* Asiakkaan visio tuotteesta [täällä](https://github.com/mluukkai/ohtu2017/wiki/miniprojekti-speksi)
+* Asiakkaan visio tuotteesta [täällä](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti-speksi)
 * Vaatimukset sovitaan ja niitä tarkennetaan viikoittaisissa palavereissa
 
 ## Tekniset ja prosessiin liittyvät vaatimukset
@@ -94,27 +80,38 @@
 * Ryhmä laatii yhdessä asiakkaan kanssa Product backlogin
   * Vaatimukset kirjataan backlogiin User story:inä
 * Sprintin suunnittelussa ryhmä sitoutuu toteuttamaan Backlogin kärjessä olevat User storyt
-  * jokaisen ryhmäläisen "työaika" on 4 tuntia viikossa
+  * jokaisen ryhmäläisen "työaika" on 6 tuntia viikossa
     * työajan ylittävä sankarikoodaus ei ole suositeltavaa, se on jopa kiellettyä
   * ryhmä sitoutuu ainoastaan niihin User storyihin, jotka se kuvittelee kykenevänsä toteuttamaan sprintissä alla olevan **Definition of Donen** mukaan
 * ryhmä ylläpitää Sprint Backlogia
   * User storyt jaetaan sprintin suunnittelussa teknisen tason tehtäviksi
   * ryhmä tekee päivittäin jäljellä olevan työajan arviointia ja dokumentoi tämän Sprintin Burndown-käyränä
-  * Koodi on talletettu GitHub:iin 
+  * sprint backlogista tulee ilmetä kunkin taskin osalta 
+    * jäljellä olevan työajan estimaatit
+    * taskin tila (esim. aloitettu, ohjelmoitu, testauksessa, valmis)
+    * taskin tekijä(t)
 * Ryhmä toteuttaa jatkuvaa integraatiota (Continuous Integration) 
   * <https://travis-ci.org/> 
+* Koodi on talletettu GitHub:iin 
+* projektin Github-repositoriolla on järkevä Readme 
 
-Missä formaatissa product backlog ja sprint backlog pidetään?
+### Missä formaatissa product backlog ja sprint backlog pidetään?
 
-* esim. Google Docs -spreadsheetinä, mallia voi ottaa seuraavista:
+* backlogissa vaatimukset ilmaistaan järkevästi muotoiltuna user storyinä
+* kuten edellä todettiin sprint backlogista tulee ilmetä kunkin taskin osalta 
+  * jäljellä olevan työajan estimaatit
+  * taskin tila (esim. aloitettu, ohjelmoitu, testauksessa, valmis)
+  * taskin tekijä(t)
+* Backlogit voi toteuttaa esim. Google Docs -spreadsheetinä, mallia voi ottaa seuraavista:
  * <http://www.mountaingoatsoftware.com/scrum/sprint-backlog>
  * erään ohtuprojektin [backlogit](https://docs.google.com/spreadsheets/d/13RzIZI2NFFuV0zdRjrrfoC-CrootK8AZNuHS571Wlxo/edit#gid=1)
-* **Ryhmä lisää linkit backlogeihin, travisiin ja sovelluksen toimivaan versioon (jos sovellus on verkossa) miniprojektin Github-repositorion readmeen**
+* **Ryhmän tulee lisätä linkit backlogeihin, travisiin ja sovelluksen toimivaan versioon (jos sovellus on verkossa) miniprojektin Github-repositorion readmeen**
 
 ### Definition of done
 
-* User storyille on määriteltävä hyväksymäkriteerit, jotka dokumentoidaan [Cucumberin](https://github.com/mluukkai/ohtu2017/blob/master/web/cucumber.md) featureiksi
-* Toteututun koodin testikattavuus tulee olla mielellään 100% (rivikattavuus)
+* User storyille tulee määritellä hyväksymäkriteerit, jotka dokumentoidaan [Cucumberin](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/cucumber.md) featureiksi
+  * hyvänä käytänteenä on laittaa Readmesta linkki hyväksymäkriteerit määritteleviin tiedostoihin
+* Toteututun koodin testikattavuus tulee olla vähintään 90% (rivikattavuus)
 * Asiakas pääsee näkemään koko ajan koodin ja testien tilanteen CI-palvelimelta
 * Koodin ylläpidettävyyden tulee olla mahdollisimman hyvä
   * järkevä nimeäminen
@@ -124,10 +121,14 @@ Missä formaatissa product backlog ja sprint backlog pidetään?
 ## Työn arvostelu
 
 * Miniprojektista saa maksimissaan 10 kurssipistettä (muut laskarit 10 pistettä ja koe 20 pistettä)
- * sprinteistä 1, 2 on jaossa 2 kurssipistettä, sprintistä 3 ja 4 jaossa 2.5 kurssipistettä
- * ensisijainen arvostelukriteeti on ohjelmaan toteutettujen featureiden laatu, tasainen eteneminen ja prosessin seuraaminen (ks. edellinen luku)
- * ryhmän pisteiden lisäksi jaossa on henkilökohtaiseen suoritukseen perustuva piste, joka voi myös olla negatiivinen (ks tarkemmin [täältä](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita#henkilökohtainen-suoriutuminen--1-0-1p-poikkeustapauksissa--2-tai-2p-mahdollinen)), eli passiivinen osallistuminen ryhmään ei tuo automaattisesti samoja pisteitä kuin aktiivisille ryhmäläisille 
+* Miniprojektista saatavat kurssipisteet määräytyvät seuraavasti
+  * jokaisesta sprintistä **ryhmälle** on jaossa 2.5 kurssipistettä
+  * ensisijainen arvostelukriteeti on prosessin seuraaminen (ks. edellinen luku), tasainen eteneminen ja ohjelmaan toteutettujen ominaisuuksien laatu,  
+   * toteutettujen ominaisuuksien määrän merkitys arvostelussa on pienempi
+  * Jokaiselle opiskelijalle määritellään kerroin (väliltä 0-2), jonka arvolla kertomalla ryhmäpisteet muutetaan henkilökohtaisiksi, miniprojektista saataviksi kurssipisteiksi
+  * kertoin muodostuu seuraavien seikkojen perusteella
 
-Täysiin pisteisiin kunkin viikon sprintissä vaaditaan kaikkien [Tekniset ja prosessiin liittyvät vaatimukset](https://github.com/mluukkai/ohtu2017/wiki/Miniprojekti#tekniset-ja-prosessiin-liittyvät-vaatimukset)-kohdassa mainittujen asioiden noudattamista
 
-Tarkemmat sprinteittäiset arvosteluperusteet [täällä](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita)
+Täysiin pisteisiin kunkin viikon sprintissä vaaditaan kaikkien [Tekniset ja prosessiin liittyvät vaatimukset](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Miniprojekti#tekniset-ja-prosessiin-liittyvät-vaatimukset)-kohdassa mainittujen asioiden noudattamista
+
+Tarkemmat sprinteittäiset arvosteluperusteet [täällä](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Miniprojektin-arvosteluperusteita)
