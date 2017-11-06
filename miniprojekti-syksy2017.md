@@ -46,8 +46,8 @@
 * asiakaspalaverin pohjalta ryhmä tekee alustavan product backlogin ja sopii asiakkaan kanssa ensimmäisen sprintin tavoitteesta
 * ryhmä suunnittelee ensimmäisen sprintin ja aloittaa työskentelyn
   * sprintin suunnittelun tuloksena ryhmä tekee sprint backlogin
-  * _[Mitä pitää olla sprint backlogissa? (ohjeita välineen valitsemiseen)]_
-* Muistilista tiimille sprinttiin 1: ks. [arvosteluperusteet](https://github.com/mluukkai/ohtu2017/wiki/Miniprojektin-arvosteluperusteita)
+  * backlogin sisällöstä enemmän [täällä](https://github.com/mluukkai/ohtu2017/wiki/Miniprojekti#tekniset-ja-prosessiin-liittyvät-vaatimukset)
+* Muistilista tiimille sprinttiin 1: ks. [arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotantou2017/wiki/Miniprojektin-arvosteluperusteita)
 * ryhmät varaavat tapaamisen sprinttien 2-4 asiakastapaamisille
   * tapaamisaikojen varaaminen [täältä](https://docs.google.com/document/d/1AZ95kE5PL5HmH3YYUgcY1SXuhrDzOfwzwwd1EdMGH7A/edit?usp=sharin)
 
@@ -81,13 +81,15 @@
 * Ryhmä laatii yhdessä asiakkaan kanssa Product backlogin
   * Vaatimukset kirjataan backlogiin User story:inä
 * Sprintin suunnittelussa ryhmä sitoutuu toteuttamaan Backlogin kärjessä olevat User storyt
-  * jokaisen ryhmäläisen "työaika" on 6 tuntia viikossa
-    * työajan ylittävä sankarikoodaus ei ole suositeltavaa, se on jopa kiellettyä
-  * ryhmä sitoutuu ainoastaan niihin User storyihin, jotka se kuvittelee kykenevänsä toteuttamaan sprintissä alla olevan **Definition of Donen** mukaan
-* ryhmä ylläpitää Sprint Backlogia
+  * Jokaisen ryhmäläisen "työaika" on 6 tuntia viikossa
+    * Työajan ylittävä sankarikoodaus ei ole suositeltavaa, se on jopa kiellettyä
+  * Ryhmä sitoutuu ainoastaan niihin User storyihin, jotka se kuvittelee kykenevänsä toteuttamaan sprintissä **Definition of Donen** mukaan. Definition of Done on määritelty alla
+  * Kannattaa huomata, että storyihin sitoutuminen ei tarkoita sitä, että ne on pakko tehdä valmiiksi. Ohjelmistoja tehdessä sattuu ja tapahtuu ennakoimattomia asioita, ja aina suunnitelmat eivät toteudu. 
+  * Asiakkaalle ei kannata luvata liikaa, ja varsinkin ensimmäisten sprinttien aikana arvioissa on otava varovaisempi.
+* Ryhmä ylläpitää Sprint Backlogia
   * User storyt jaetaan sprintin suunnittelussa teknisen tason tehtäviksi
-  * ryhmä tekee päivittäin jäljellä olevan työajan arviointia ja dokumentoi tämän Sprintin Burndown-käyränä
-  * sprint backlogista tulee ilmetä kunkin taskin osalta 
+  * Ryhmä tekee päivittäin jäljellä olevan työajan arviointia ja dokumentoi tämän Sprintin Burndown-käyränä
+  * Sprint backlogista tulee ilmetä kunkin taskin osalta 
     * jäljellä olevan työajan estimaatit
     * taskin tila (esim. aloitettu, ohjelmoitu, testauksessa, valmis)
     * taskin tekijä(t)
@@ -96,7 +98,7 @@
 * Koodi on talletettu GitHub:iin 
 * projektin Github-repositoriolla on järkevä Readme 
 
-### Missä formaatissa product backlog ja sprint backlog pidetään?
+### Product ja sprint backlog
 
 * backlogissa vaatimukset ilmaistaan järkevästi muotoiltuna user storyinä
 * kuten edellä todettiin sprint backlogista tulee ilmetä kunkin taskin osalta 
@@ -104,9 +106,9 @@
   * taskin tila (esim. aloitettu, ohjelmoitu, testauksessa, valmis)
   * taskin tekijä(t)
 * Backlogit voi toteuttaa esim. Google Docs -spreadsheetinä, mallia voi ottaa seuraavista:
- * <http://www.mountaingoatsoftware.com/scrum/sprint-backlog>
  * erään ohtuprojektin [backlogit](https://docs.google.com/spreadsheets/d/13RzIZI2NFFuV0zdRjrrfoC-CrootK8AZNuHS571Wlxo/edit#gid=1)
-* **Ryhmän tulee lisätä linkit backlogeihin, travisiin ja sovelluksen toimivaan versioon (jos sovellus on verkossa) miniprojektin Github-repositorion readmeen**
+ * <http://www.mountaingoatsoftware.com/scrum/sprint-backlog> (tämä on sikäli huono, että siitä eivät ilmene taskin tekijät)
+* **Ryhmän tulee lisätä linkit backlogeihin, Travisiin ja sovelluksen toimivaan versioon (jos sovellus on verkossa) miniprojektin Github-repositorion readmeen**
 
 ### Definition of done
 
