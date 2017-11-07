@@ -123,7 +123,13 @@
 
 ## Teknologisia vihjeitä
 
-* varoitus springistä, linkki esimerkkirepositorioon, missa spring boot + cucumber + selenium
+* kokonaan uusien teknologioiden opettelu miniprojektin yhteydessä ei ole välttämättä järkevää
+* mahdollisten koodikirjastojen käyttöönotto, testien tekeminen ja CI:n konfigurointi tulee viemään ainakin alussa todella paljon aikaa
+* jos haluatte käyttää tietokantaa, on Tikapestakin tuttu sqlite hyvä vaihtoehto  
+  * Tikapen laskareissa käytetyn todo-sovelluksen gradle-versio osoitteessa https://github.com/mluukkai/tikape-todo
+* viikon 3 laskareista kannattaa ottaa mallia cucumberilla tapahtuvaan storyjen testaamiseen 
+* **DANGER** edellisinä vuosina on huomattu, että Java Springin konfigurointi (toimimaan yhdessä gradlen, cucumberin ja Travisin kanssa) miniprojektille varatun ajan puitteissa on osoittautunut haastavaksi. Käyttäkää siis springiä omalla vastuulla
+  * mikään ei kuitenkaan ole mahdotonta, viime kevään miniprojekteista löytyy eräs Spring-konfiguraatio https://github.com/TKT-FUBAR/Ohtu-miniprojekti.git
 
 ## Työn arvostelu
 
