@@ -128,6 +128,8 @@
 * jos haluatte käyttää tietokantaa, on Tikapestakin tuttu sqlite hyvä vaihtoehto  
   * Tikapen laskareissa käytetyn todo-sovelluksen gradle-versio osoitteessa https://github.com/mluukkai/tikape-todo
 * viikon 3 laskareista kannattaa ottaa mallia cucumberilla tapahtuvaan storyjen testaamiseen 
+* Ohjelmoinnin jatkokurssilla on tehty graafisia käyttöliittymiä viime keväästä asti JavaFX-kirjastolla. JavaFX:n   automatisoitu testaaminen on mahdollista [TestFX](https://github.com/TestFX/TestFX)-kirjaston avulla. Kirjaston dokumentaatio ei ole parhaasta päästä
+  * yksinkertainen gradle+javaFX+travis konfiguraatio osoitteessa https://github.com/mluukkai/fx-testing
 * **DANGER** edellisinä vuosina on huomattu, että Java Springin konfigurointi (toimimaan yhdessä gradlen, cucumberin ja Travisin kanssa) miniprojektille varatun ajan puitteissa on osoittautunut haastavaksi. Käyttäkää siis springiä omalla vastuulla
   * mikään ei kuitenkaan ole mahdotonta, viime kevään miniprojekteista löytyy eräs Spring-konfiguraatio https://github.com/TKT-FUBAR/Ohtu-miniprojekti.git
 
