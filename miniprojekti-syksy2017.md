@@ -5,7 +5,7 @@
   * ti 14.11. 12-14 CK112 
   * to 16.11. 16-18 CK112 
 
-* _Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien ryhmäläisten tulee osallistua samaan tilaisuuteen.
+* _Osallistu yhteen tilaisuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien ryhmäläisten tulee osallistua samaan tilaisuuteen.
 
 ## Johdanto
 
