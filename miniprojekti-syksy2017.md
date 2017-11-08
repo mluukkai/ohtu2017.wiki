@@ -24,7 +24,7 @@
   * ma 13.11. 12.30-14 CK112 
   * ti 14.11. 12-14 CK112 
   * to 16.11. 16-18 CK112 
-* Jokaisen _tulee osallistua yhteen tilasuuteen_. Paikalla on oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen.
+* Jokaisen _tulee osallistua yhteen tilaisuuteen_. Paikalla on oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen.
 
 * Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä osoitteeseen tdb
 * kun tulet asiakastapaamiseen, sinun on syytä tuntea viikkojen 1-2 luennoilla käsitellyt asiat: 
