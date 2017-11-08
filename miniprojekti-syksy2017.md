@@ -132,6 +132,7 @@ README:ssa tulee löytyä ainakin seuraavat asiat:
 ## Teknologisia vihjeitä
 
 * kokonaan uusien teknologioiden opettelu miniprojektin yhteydessä ei ole välttämättä järkevää
+* komentoriviltä toimiva sovellus on teknologioiden suhteen riskittömin vaihtoehto ainakin Javaa käytettäessä
 * mahdollisten koodikirjastojen käyttöönotto, testien tekeminen ja CI:n konfigurointi tulee viemään ainakin alussa todella paljon aikaa
 * jos haluatte käyttää tietokantaa, on Tikapestakin tuttu _sqlite_ hyvä vaihtoehto  
   * Tikapen laskareissa käytetyn todo-sovelluksen gradle-versio osoitteessa https://github.com/mluukkai/tikape-todo
