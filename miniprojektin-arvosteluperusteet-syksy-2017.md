@@ -13,6 +13,8 @@
 
 On suositeltavaa, että jokainen tekee (omalta koneeltaan) heti alussa yhden testicommitin ja tarkastaa, että Git on konfiguroitu oikein.
 
+Jos committisi ovat kadoksissa, lue [tämä]()
+
 ## Ensimmäisen sprintin arvosteluperusteet:
 
 Projekti tulee olla rekisteröity osoitteeseen 
@@ -44,3 +46,11 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laitt
   * readmesta löytyy linkki backlogeihin
   * definition of done kirjattu eksplisiittisesti 
   * linkki travisiin ja sovellukseen jos kyse web-sovelluksesta
+
+## commitit kadoksissa
+
+![](https://github.com/mluukkai/ohtu2017/raw/master/images/commit1.png)
+
+![](https://github.com/mluukkai/ohtu2017/raw/master/images/commit2.png)
+
+![](https://github.com/mluukkai/ohtu2017/raw/master/images/commit3.png)
