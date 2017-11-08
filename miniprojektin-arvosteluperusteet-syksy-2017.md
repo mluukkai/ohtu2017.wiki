@@ -23,29 +23,29 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laitt
 
 ### Täysiin pisteisiin (2.5p) vaaditaan:
 
-* product backlog 
+* (0.5p) product backlog 
   * backlog on DEEP (storyjä ei tarvitse estimoida)
-* sprintin 1 backlog
+* (0.5p) sprintin 1 backlog
   * sprintiin valitut user storyt jaettu teknisen tason taskeiksi
   * päivittäinen jäjellä oleva työmäärä arvioitu taskeittain
   * burndown-käyrä olemassa
   * jokaiseen taskiin on merkitty sen tekijä(t)
-* sprintiin 1 valittujen storyjen hyväksymisehdot kirjattu
-* testaus
+* (0.5p) sprintiin 1 valittujen storyjen hyväksymisehdot kirjattu
+* (0.5p) testaus
   * toteutettua koodia on yksikkötestattu kohtuullisella tasolla
   * ainakin jossain storyssä hyväksymäehtojen testausta (cucumber)	
-* jatkuva integraatio
+* (0.5p) jatkuva integraatio
   * koodi githubissa
   * travis suorttaa ainakin yksikkötestit
-* toteutus
+* (0.5p) toteutus
   * ainakin _yksi_ sprintin tavoitteeseen sovituista storyistä toteutettu Definition of donen mukaisella tasolla
-* työtä tehty tasaisesti
+* (0.25p) työtä tehty tasaisesti
   * kaikki ei saa olla yhtenä päivänä tehty
-* toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti1) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). Jos kyseessä ei ole websovellus, releaseen liitetään projektin ajettava jar-tiedosto
-* github readme:
+* (0.25p) github readme:
   * readmesta löytyy linkki backlogeihin
   * definition of done kirjattu eksplisiittisesti 
   * linkki travisiin ja sovellukseen jos kyse web-sovelluksesta
+  * jos kyse työpöytäsovelluksesta, ohjelman asennus- ja käyttöohje
 
 ## commitit kadoksissa
 
