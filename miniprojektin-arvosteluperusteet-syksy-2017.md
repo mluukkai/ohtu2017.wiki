@@ -49,8 +49,14 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laitt
 
 ## commitit kadoksissa
 
+Jos committisi yhteydessä näkyy (gitin email-osoitteen konfiguroinnista huolimatta) harmaa symbooli kuten seuraavista alempi
+
 ![](https://github.com/mluukkai/ohtu2017/raw/master/images/commit1.png)
 
+Klikkaa harmaan commitin nimeä katso mikä on email-osoite, joka commitiin liittyy mutta mitä github ei tunnista osoitteeksesi.
+
 ![](https://github.com/mluukkai/ohtu2017/raw/master/images/commit2.png)
+
+Lisää osoite _settings_-valikosta:
 
 ![](https://github.com/mluukkai/ohtu2017/raw/master/images/commit3.png)
