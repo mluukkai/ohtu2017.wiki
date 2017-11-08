@@ -13,7 +13,7 @@
 
 On suositeltavaa, että jokainen tekee (omalta koneeltaan) heti alussa yhden testicommitin ja tarkastaa, että Git on konfiguroitu oikein.
 
-Jos committisi ovat kadoksissa, lue [tämä]()
+Jos committisi ovat kadoksissa, lue [tämä](https://github.com/mluukkai/ohtu2017/wiki/miniprojektin-arvosteluperusteet-syksy-2017#commitit-kadoksissa)
 
 ## Ensimmäisen sprintin arvosteluperusteet:
 
