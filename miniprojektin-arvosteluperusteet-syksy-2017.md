@@ -16,12 +16,6 @@ Miniprojektista saatavat kurssipisteet määräytyvät seuraavasti
   * loppuraportti
 * perusteeton osallistumattomuus sprinttiin johtaa miniprojektisuorituksen hylkäämiseen
 
-**Huom:** koska Githubiin tehtävien commitien määrä (ja laatu) vaikuttaa henkilökohtaisiin pisteisiin, varmista, että olet konfiguroinit email-osoitteesi gitiin ks. [lh1 tehtävä 2](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/1.md#2-githubiin), ja että commitatessasi ryhmäsi repositorioon tunnuksesi näkyy oikein repositorion commit-listalla, ja että tunnuksesi tulee repositorion [contributors](https://github.com/mluukkai/ohjelmistotuotanto2017/graphs/contributors)-listalle.
-
-On suositeltavaa, että jokainen tekee (omalta koneeltaan) heti alussa yhden testicommitin ja tarkastaa, että Git on konfiguroitu oikein.
-
-Jos committisi ovat kadoksissa, lue [tämä](https://github.com/mluukkai/ohtu2017/wiki/miniprojektin-arvosteluperusteet-syksy-2017#commitit-kadoksissa)
-
 ## Ensimmäisen sprintin arvosteluperusteet:
 
 Projekti tulee olla rekisteröity osoitteeseen 
@@ -53,6 +47,12 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laitt
   * definition of done kirjattu eksplisiittisesti 
   * linkki travisiin ja sovellukseen jos kyse web-sovelluksesta
   * jos kyse työpöytäsovelluksesta, ohjelman asennus- ja käyttöohje
+
+## varmista, että commitisi näkyvät githubissa oikein
+
+Koska Githubiin tehtävien commitien määrä (ja laatu) vaikuttaa henkilökohtaisiin pisteisiin, varmista, että olet konfiguroinit email-osoitteesi gitiin ks. [lh1 tehtävä 2](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/1.md#2-githubiin), ja että commitatessasi ryhmäsi repositorioon tunnuksesi näkyy oikein repositorion commit-listalla, ja että tunnuksesi tulee repositorion [contributors](https://github.com/mluukkai/ohjelmistotuotanto2017/graphs/contributors)-listalle.
+
+On suositeltavaa, että jokainen tekee (omalta koneeltaan) heti alussa yhden testicommitin ja tarkastaa, että Git on konfiguroitu oikein.
 
 ## commitit kadoksissa
 
