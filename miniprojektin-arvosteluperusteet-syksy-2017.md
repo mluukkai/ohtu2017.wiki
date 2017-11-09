@@ -2,20 +2,21 @@ Miniprojektista saa maksimissaan 10 kurssipistettä (laskarit 10 pistettä ja ko
 
 Miniprojektista saatavat kurssipisteet määräytyvät seuraavasti
 * jokaisesta sprintistä on jaossa **ryhmälle**  2.5 kurssipistettä
-* ensisijainen arvostelukriteeti on prosessin seuraaminen, tasainen eteneminen ja ohjelmaan toteutettujen ominaisuuksien laatu
-* toteutettujen ominaisuuksien määrän merkitys arvostelussa on pienempi
-* tarkemmat sprinttikohtaiset arvosteluperusteet alla
+  * ensisijainen arvostelukriteeti on prosessin seuraaminen, tasainen eteneminen ja ohjelmaan toteutettujen ominaisuuksien laatu
+  * toteutettujen ominaisuuksien määrän merkitys arvostelussa on pienempi
+  * tarkemmat sprinttikohtaiset arvosteluperusteet alla
 * jokainen opiskelija saa oletusarvoisesti ryhmälle annetut sprintin pisteet 
 * pisteitä voidaan kuitenkin skaalata +-1:llä pisteellä
 * skaalaus perustuu seuraaviin seikkoihin
   * projektin lopussa annettava anonyymi vertaispalaute
-  * osallistuminen asiakastapaamisiin
+  * osallistuminen asiakastapaamisiin 
+    * ilman ennalta ilmoitettua hyvää perustetta poissaololle, skaalataan automaattisesti -1:llä
   * ryhmän github-repositoriossa näkyvät commitit
   * työn tasainen edistäminen
   * loppuraportti
 * perusteeton osallistumattomuus sprinttiin johtaa miniprojektisuorituksen hylkäämiseen
 
-**Huom:** koska Githubiin tehtävien commitien määrä (ja laatu) vaikuttaa henkilökohtaiseen pisteeseen, varmista, että olet konfiguroinit email-osoitteesi gitiin ks. [lh1 tehtävä 2](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/1.md#2-githubiin), ja että commitatessasi ryhmäsi repositorioon tunnuksesi näkyy oikein repositorion commit-listalla, ja että tunnuksesi tulee repositorion [contributors](https://github.com/mluukkai/ohjelmistotuotanto2017/graphs/contributors)-listalle.
+**Huom:** koska Githubiin tehtävien commitien määrä (ja laatu) vaikuttaa henkilökohtaisiin pisteisiin, varmista, että olet konfiguroinit email-osoitteesi gitiin ks. [lh1 tehtävä 2](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/1.md#2-githubiin), ja että commitatessasi ryhmäsi repositorioon tunnuksesi näkyy oikein repositorion commit-listalla, ja että tunnuksesi tulee repositorion [contributors](https://github.com/mluukkai/ohjelmistotuotanto2017/graphs/contributors)-listalle.
 
 On suositeltavaa, että jokainen tekee (omalta koneeltaan) heti alussa yhden testicommitin ja tarkastaa, että Git on konfiguroitu oikein.
 
