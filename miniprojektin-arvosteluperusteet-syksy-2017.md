@@ -12,6 +12,7 @@ Miniprojektista saatavat kurssipisteet määräytyvät seuraavasti
   * osallistuminen asiakastapaamisiin 
     * ilman ennalta ilmoitettua hyvää perustetta poissaololle, skaalataan automaattisesti -1:llä
   * ryhmän github-repositoriossa näkyvät commitit
+    * https://github.com/mluukkai/ohtu2017/wiki/miniprojektin-arvosteluperusteet-syksy-2017#varmista-että-commitisi-näkyvät-githubissa-oikein
   * työn tasainen edistäminen
   * loppuraportti
 * perusteeton osallistumattomuus sprinttiin johtaa miniprojektisuorituksen hylkäämiseen
