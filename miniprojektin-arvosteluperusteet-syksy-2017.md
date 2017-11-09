@@ -19,9 +19,9 @@ Miniprojektista saatavat kurssipisteet määräytyvät seuraavasti
 
 ## Ensimmäisen sprintin arvosteluperusteet:
 
-Projekti tulee olla rekisteröity osoitteeseen 
+Projekti tulee olla rekisteröity osoitteeseen TBD
 
-Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laittaa projektin githubin README:hen!
+Linkit projektin backlogeihin ja muihin dokumentteihin (ja niihin tulee olla koko maailmalla lukuoikeus), ja travisiin tulee laittaa projektin githubin README:hen!
 
 ### Täysiin pisteisiin (2.5p) vaaditaan:
 
