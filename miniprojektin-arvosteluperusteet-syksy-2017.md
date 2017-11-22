@@ -55,6 +55,8 @@ Linkit projektin backlogeihin ja muihin dokumentteihin (ja niihin tulee olla kok
   * linkki travisiin ja sovellukseen jos kyse web-sovelluksesta
   * jos kyse työpöytäsovelluksesta, ohjelman asennus- ja käyttöohje
 
+Sprintin maksimi on 2.5 pistettä.
+
 ## Sprintin 2 arvosteluperusteet
 
 ### pisteet jakautuvat seuraavasti
@@ -68,10 +70,11 @@ Linkit projektin backlogeihin ja muihin dokumentteihin (ja niihin tulee olla kok
   * taskien jäljelläolevaa työtä on arvioitu lähes päivittäin
   * sprintin burndown olemassa 
 * (0.25p) jatkuva integraatio
+  * travis suorttaa testit
+* (0.25p) githubin README:stä linkki testikattavuusraporttiin
 * (0.25p) työtä on tehty tasaisesti
-* (0.5p) toteutus
-  * suurin osa sprintin tavoitteeseen sovituista storyistä toteutettu Definition of donen mukaisella tasolla
-* (0.5p) toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti2) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). 
+* (0.5p) suurin osa sprintin user storyistä toteutettu Definition of donen mukaisella tasolla
+* (0.25p) toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti2) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). 
   * Jos kyseessä on konsolisovellus, releaseen liitetään projektin ajettava jar-tiedosto
 
 
