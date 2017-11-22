@@ -12,18 +12,24 @@ Miniprojektista saatavat kurssipisteet määräytyvät seuraavasti
   * osallistuminen asiakastapaamisiin 
     * ilman ennalta ilmoitettua hyvää perustetta poissaololle, skaalataan automaattisesti -1:llä
   * ryhmän github-repositoriossa näkyvät commitit
-    * [varmista, että committisi näkyvät githubissa oikein](https://github.com/mluukkai/ohtu2017/wiki/miniprojektin-arvosteluperusteet-syksy-2017#varmista-että-commitisi-näkyvät-githubissa-oikein)
+    * [varmista, että committisi näkyvät githubissa oikein](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojektin-arvosteluperusteet#varmista-että-commitisi-näkyvät-githubissa-oikein)
   * työn tasainen edistäminen
   * loppuraportti
 * perusteeton osallistumattomuus sprinttiin johtaa miniprojektisuorituksen hylkäämiseen
 
 ## Ensimmäisen sprintin arvosteluperusteet:
 
-Projekti tulee olla rekisteröity osoitteeseen TBD
+Projekti tulee olla rekisteröity osoitteeseen https://studies.cs.helsinki.fi/ohtustats
+* **yksi ryhmäläinen** kirjautuu järjestelmään, menee välilehdelle miniprojects
+  * luo projektin _create project_ -napista avautuvasta lomakkeesta
+  * ja jakaa muille ryhmäläisille luodin projektin id:n
+* **muut ryhmäläiset** kirjautuvat järjestelmään ja liittyvät id:n avulla ryhmään _join project_ -napista avautuvasta lomakkeesta
+
+**Jokaisen ryhmäläisen on oltava rekisteröitynyt projektiin viimeistään ensimmäisen sprintin asiakaspalaverissa.** 
 
 Linkit projektin backlogeihin ja muihin dokumentteihin (ja niihin tulee olla koko maailmalla lukuoikeus), ja travisiin tulee laittaa projektin githubin README:hen!
 
-### Täysiin pisteisiin (2.5p) vaaditaan:
+### pisteitä kertyy seuraavista asioista
 
 * (0.5p) product backlog 
   * backlog on DEEP (storyjä ei tarvitse estimoida)
@@ -48,6 +54,26 @@ Linkit projektin backlogeihin ja muihin dokumentteihin (ja niihin tulee olla kok
   * definition of done kirjattu eksplisiittisesti 
   * linkki travisiin ja sovellukseen jos kyse web-sovelluksesta
   * jos kyse työpöytäsovelluksesta, ohjelman asennus- ja käyttöohje
+
+## Sprintin 2 arvosteluperusteet
+
+### pisteet jakautuvat seuraavasti
+
+* (0.5p) kattavahko testaus yksikkö- ja storytasolla
+* (0.25p) product backlog asiallisessa kunnossa
+  * sisältää user storyt priorisoituna
+  * estimointia ei vaadita
+* (0.25p) sprint backlog asiallisessa kunnossa
+  * sisältää valittujen storyen toteuttamiseen edellytettävät taskit
+  * taskien jäljelläolevaa työtä on arvioitu lähes päivittäin
+  * sprintin burndown olemassa 
+* (0.25p) jatkuva integraatio
+* (0.25p) työtä on tehty tasaisesti
+* (0.5p) toteutus
+  * suurin osa sprintin tavoitteeseen sovituista storyistä toteutettu Definition of donen mukaisella tasolla
+* (0.5p) toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti2) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). 
+  * Jos kyseessä on konsolisovellus, releaseen liitetään projektin ajettava jar-tiedosto
+
 
 ## varmista, että commitisi näkyvät githubissa oikein
 
