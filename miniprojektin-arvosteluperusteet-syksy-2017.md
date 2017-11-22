@@ -61,14 +61,14 @@ Sprintin maksimi on 2.5 pistettä.
 
 ### pisteet jakautuvat seuraavasti
 
+* (0.25p) product backlog 
+  * backlog on DEEP (storyjä ei tarvitse estimoida)
+* (0.25p) sprintin 1 backlog
+  * sprintiin valitut user storyt jaettu teknisen tason taskeiksi
+  * päivittäinen jäjellä oleva työmäärä arvioitu taskeittain
+  * burndown-käyrä olemassa
+  * jokaiseen taskiin on merkitty sen tekijä(t)
 * (0.5p) kattavahko testaus yksikkö- ja storytasolla
-* (0.25p) product backlog asiallisessa kunnossa
-  * sisältää user storyt priorisoituna
-  * estimointia ei vaadita
-* (0.25p) sprint backlog asiallisessa kunnossa
-  * sisältää valittujen storyen toteuttamiseen edellytettävät taskit
-  * taskien jäljelläolevaa työtä on arvioitu lähes päivittäin
-  * sprintin burndown olemassa 
 * (0.25p) jatkuva integraatio
   * travis suorttaa testit
 * (0.25p) githubin README:stä linkki testikattavuusraporttiin
