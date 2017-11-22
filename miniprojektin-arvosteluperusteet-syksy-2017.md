@@ -68,11 +68,11 @@ Sprintin maksimi on 2.5 pistettä.
   * päivittäinen jäjellä oleva työmäärä arvioitu taskeittain
   * burndown-käyrä olemassa
   * jokaiseen taskiin on merkitty sen tekijä(t)
+* (0.25p) sprintiin 1 valittujen storyjen hyväksymisehdot kirjattu
 * (0.5p) kattavahko testaus yksikkö- ja storytasolla
 * (0.25p) jatkuva integraatio
   * travis suorttaa testit
 * (0.25p) githubin README:stä linkki testikattavuusraporttiin
-* (0.25p) työtä on tehty tasaisesti
 * (0.5p) suurin osa sprintin user storyistä toteutettu Definition of donen mukaisella tasolla
 * (0.25p) toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti2) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). 
   * Jos kyseessä on konsolisovellus, releaseen liitetään projektin ajettava jar-tiedosto
