@@ -63,15 +63,15 @@ Sprintin maksimi on 2.5 pistettä.
 
 * (0.25p) product backlog 
   * backlog on DEEP (storyjä ei tarvitse estimoida)
-* (0.25p) sprintin 1 backlog
+* (0.25p) sprintin 2 backlog
   * sprintiin valitut user storyt jaettu teknisen tason taskeiksi
   * päivittäinen jäjellä oleva työmäärä arvioitu taskeittain
   * burndown-käyrä olemassa
   * jokaiseen taskiin on merkitty sen tekijä(t)
-* (0.25p) sprintiin 1 valittujen storyjen hyväksymisehdot kirjattu
+* (0.25p) sprintiin 2 valittujen storyjen hyväksymisehdot kirjattu
 * (0.5p) kattavahko testaus yksikkö- ja storytasolla
 * (0.25p) jatkuva integraatio
-  * travis suorttaa testit
+  * travis suorittaa testit
 * (0.25p) githubin README:stä linkki testikattavuusraporttiin
 * (0.5p) suurin osa sprintin user storyistä toteutettu Definition of donen mukaisella tasolla
 * (0.25p) toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti2) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). 
