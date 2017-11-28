@@ -84,20 +84,6 @@ Sprintin maksimi on 2.5 pistettä.
 
 ## Sprintin 3 arvosteluperusteet
 
-_copypaste vanhasta_
-
-Samat vaatimukset kuin edellisessä sprintissä. Lisäyksenä seuraava
-* projektin readme-tiedostossa on oltava ohjeet sovelluksen käynnistämistä varten
-  * jos kyse web-sovelluksesta, riittää sovelluksen osoite
-  * jos sovellus suoritetaan komentoriviltä, tulee käynnistysohjeen myös kertoa mistä ohjelman uusimman version _jar_-tiedosto 
-
-Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
-* prosessi (backlogit, työ etenee tasaisesti, release) 1p
-* testaus (yksikkö- ja storytasolla) ja jatkuva integraatio 1p  
-* asiakkaan toivoma toiminnallisuus 0.5p
-
-### Sprintin 3 arvosteluperusteet v2
-
 Samat vaatimukset kuin viime viikolla, mutta muutama lisävaatimus ja huomio:
 
 Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
@@ -108,9 +94,9 @@ Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
   * Jos sovellus suoritetaan komentoriviltä, tulee käynnistysohjeen kertoa mistä löytyy ohjelman uusimman version _jar_-tiedosto 
   * Jos kyse web-sovelluksesta, riittää sovelluksen osoite
 * (1p) Koodi, käytänteet, testaus ja jatkuva integraatio
-  * Koodi helposti ylläpidettävää ja hyvien ohjelmointikäytänteiden mukaista
   * Sovellus on tuotannossa. Master branch = tuotanto. Pushaus masteriin ei saa rikkoa testejä.
-  * Hyväksymisehdot kattavasti testattu - huom. validoinnit!
+  * Testauskattavuus riittävällä tasolla
+  * Hyväksymiskriteerit kattavasti testattu - huom. validoinnit!
   * Linkki testikattavuusraporttiin
 * (0.25p) Asiakkaan toivoma toiminnallisuus
 * (0.25p) Demoon valmistauduttu hyvin
