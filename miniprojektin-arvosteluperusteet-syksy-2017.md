@@ -104,6 +104,21 @@ Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
   * Demot esittelevät sprinttiin valitut User Storyt hyväksymiskriteereineen
   * Testidatassa _asdfasdf, 1234, matti meikäläinen_ jne. puppudata kielletty
 
+
+## Sprintin 4 arvosteluperusteet
+
+(vanha versio)
+
+Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
+* prosessin noudattaminen 0.5p ja testaus 1p
+ * samat vaatimukset kuin edellisillä viikoilla
+* koodin sisäinen laatu 1p
+ * koodin sisäisellä laadulla tarkoitetaan luennolla 8 määriteltyjä laatuattribuutteja
+
+Ohjaajat arvioivat sprintin ennen pe 5.5. klo 23:59 githubiin pushatun koodin perusteella
+ * mahdollista palautetta annetaan tiimeille myöhemmin ilmoitettavalla tavalla
+
+
 ## varmista, että commitisi näkyvät githubissa oikein
 
 Koska Githubiin tehtävien commitien määrä (ja laatu) vaikuttaa henkilökohtaisiin pisteisiin, varmista, että olet konfiguroinit email-osoitteesi gitiin ks. [lh1 tehtävä 2](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/1.md#2-githubiin), ja että commitatessasi ryhmäsi repositorioon tunnuksesi näkyy oikein repositorion commit-listalla, ja että tunnuksesi tulee repositorion [contributors](https://github.com/mluukkai/ohjelmistotuotanto2017/graphs/contributors)-listalle.
